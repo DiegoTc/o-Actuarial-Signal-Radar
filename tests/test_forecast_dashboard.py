@@ -9,7 +9,8 @@ from http.server import ThreadingHTTPServer
 import pytest
 
 from dashboard.deployment import settings
-from dashboard.forecast import Forecast, ForecastArtifactError, ROOT, V3, csv_rows, deployment_files, verify_bundle
+from dashboard.forecast import Forecast, ForecastArtifactError, ROOT, V3, csv_rows, deployment_files, sha, verify_bundle
+from dashboard.forecast_uncertainty import FOLDER, MANIFEST_SHA, ROUTE, TABLES, ForecastUncertainty
 from dashboard.server import create_handler
 
 
@@ -24,7 +25,7 @@ def serve():
 
     def start(root=ROOT, token=None):
         config = settings({"DASHBOARD_ENV": "production", "DASHBOARD_BACKEND_TOKEN": token}) if token else settings({})
-        handler = create_handler(ExistingArtifacts(), object(), config, Forecast(root))
+        handler = create_handler(ExistingArtifacts(), object(), config, Forecast(root), uncertainty=ForecastUncertainty(root))
         server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
         servers.append(server)
         threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -177,3 +178,58 @@ def test_missing_and_tampered_bundle_return_controlled_errors(serve, tmp_path):
         file.write(" ")
     assert get(base, "/api/forecast/v3/metadata")[0] == 503
     assert get(base, "/api/summary") == (200, {"existing": True})
+
+
+def test_uncertainty_uses_frozen_coverage_and_only_available_bands(serve):
+    base = serve()
+    assert get(base, "/api/forecast/v3/metadata")[1]["local_uncertainty"]
+    _, data = get(base, ROUTE + "?method=conformal")
+    original = next(r for r in data["overview"] if r["sample"]=="original_exact" and r["level"]==80)
+    assert original["coverage"] == pytest.approx(87/126)
+    assert original["n_intervals"] == 126 and original["target_months"] == 18
+    assert any(r["band80"] for r in data["preview"])
+    assert all(r["band95"] is None for r in data["preview"])
+    assert get(base, ROUTE + "?horizon=8")[0] == 400
+    assert get(base, ROUTE + "?code=9999")[0] == 404
+    assert get(base, ROUTE, method="POST")[0] == 405
+
+
+def test_uncertainty_keeps_institutions_and_monetary_units_separate(serve):
+    base = serve()
+    _, data = get(base, ROUTE + "?series=Combinado&scenario=lag_aware&code=0616")
+    assert data["unit"] == "PROVISIONAL_HNL_EQUIVALENT"
+    assert data["status"] == "INSUFFICIENT_DATA"
+    _, data = get(base, ROUTE + "?series=Extranjera&code=0613&horizon=7&preview_horizon=7")
+    assert data["unit"] == "CNBS_PUBLISHED_UNIT_UNVERIFIED"
+    assert not any(r["method"] == "conformal" and r["level"] == 95 for r in data["matched"])
+
+
+def test_uncertainty_is_local_and_reports_missing_or_tampered_release(serve, tmp_path):
+    secret = "v"*64
+    assert get(serve(token=secret), ROUTE, secret)[0] == 404
+    base = serve(root=tmp_path)
+    assert get(base, ROUTE) == (503, {"error":"FORECAST_ARTIFACT_UNAVAILABLE"})
+    release = tmp_path / FOLDER
+    release.mkdir(parents=True)
+    for file in ("manifest.json", *TABLES):
+        shutil.copyfile(ROOT / FOLDER / file, release / file)
+    assert get(base, ROUTE)[0] == 200
+    with (release / "metrics.csv").open("a") as f:
+        f.write("changed\n")
+    assert get(base, ROUTE)[0] == 503
+    assert get(base, "/api/summary") == (200, {"existing":True})
+
+
+def test_uncertainty_release_includes_verified_frozen_sources_and_figures():
+    directory = ROOT / FOLDER
+    manifest = (directory / "manifest.json").read_bytes()
+    assert sha(manifest) == MANIFEST_SHA
+    release = json.loads(manifest)
+    assert sha((ROOT / V3 / "manifest.json").read_bytes()) == release["source_manifest_sha256"]
+    for name, digest in release["source_sha256"].items():
+        assert sha((ROOT / V3 / name).read_bytes()) == digest
+    for name, digest in release["artifact_sha256"].items():
+        assert sha((directory / name).read_bytes()) == digest
+    for name, digest in release["implementation_sha256"].items():
+        assert sha((directory.parents[1] / name).read_bytes()) == digest
+    assert len(list((directory / "figures").glob("*.png"))) == 7

@@ -1,0 +1,56 @@
+{
+  "protocol": "forecast-v3-intervals-v1",
+  "observation_cutoff": "2026-09-30",
+  "source_manifest_sha256": "6d76801540a0894b65fa2c319f704b454a8de8549c709fcdb5427d8919565d11",
+  "source_sha256": {
+    "backtest_predictions.csv": "05ea754b4864abe170a7c6c1ec7dfaf3ece8b43581d86d6d2d1b926e7ba3233d",
+    "interval_coverage.csv": "12c1ffca32d02880fbfb4a25f551fa1e32df708c63b87b26079b4e59cf4fb598",
+    "metrics_by_horizon.csv": "da5fc2689212966e8fe3317ea5e20a68ebfb18ab7a8398b259265e72971bf530",
+    "direct_market_forecasts.csv": "1e5f3ea9351efee6e3e159e7abdea4fac0830855148dded25cb74d0a2ae86d7f",
+    "market_forecasts.csv": "0ec4f7999c1d2c22767192f37f201b2e13c467e0bbb1e808260dc987243730be",
+    "forecasts_by_institution.csv": "c0dbb7b6a97c1f3f0228f503f46057007ae38a08cd2838ffc7bc0da307c3eed6",
+    "model_selection.csv": "f7dbf4d889c6157cbe3b6b5a0d826ee3f2fd9ecf9a9a12039716b9cc1e27a378",
+    "metrics_selected_models.csv": "a1cf763c83760ee8366dca9a531d8d751ef5f5aa1f393e2c0e77ada507e1b499",
+    "experimental_observations.csv": "a897cef7aa68dbfe89d0f77bf0755aa963e49c70289d42f5b83c6a8ffbe86eb6"
+  },
+  "original_checks": 2702,
+  "implementation_sha256": {
+    "methods.py": "4e4c987a0561d094abc93fea3715f9038f052496e1398256a546d3f9c6bc72ae",
+    "report.py": "4eaae4a04f3d555a47e66de0b3382f0e8ef717c243e4e6f9b7ef34937dfe1c62",
+    "run.py": "f716b05be94bd93a17b29d4cd0e54bbe8ce7aa2844134cc1df5c9071e517f25f",
+    "protocol.json": "4f7a091b129d2de3fb0e25bf4b655204fc1aa584fbb60cbbaa99a31da6520b66"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.5.4",
+    "matplotlib": "3.10.7"
+  },
+  "row_counts": {
+    "interval_predictions.csv": 51752,
+    "metrics.csv": 7220,
+    "matched_metrics.csv": 10122,
+    "settings_and_sample.csv": 364,
+    "tail_sensitivity.csv": 498,
+    "confirmation_gate.csv": 270,
+    "dependence.csv": 72
+  },
+  "artifact_sha256": {
+    "confirmation_gate.csv": "c91fb3cff439424f5828244fa9ad3b6b5b21f47096c5c2ab7ef36d7d9a327fdc",
+    "dependence.csv": "b26d36236be0a85e9bf3bb68f9f0e3a1d94c2ad1c19dbfcb3fcd1827c4ea3518",
+    "figures/amplitud.png": "e442c5570eea6fc293cc4a8bf008471ffa163cd7b72b54766a3efb0c7988f41e",
+    "figures/cobertura.png": "19e4751b1464a514c22ac5f368d40ff02d17c1bee0753ff6f508ad100d04b27e",
+    "figures/horizontes.png": "e7a5d510e4b1238aaf26091e019e816e3aab45eb01a374b66d62f1eb33a23297",
+    "figures/intervalos_historicos.png": "8058d8a8f62538359abb3a8a2cd4b264b8f393aeeb2e6fee927b48a107417888",
+    "figures/sensibilidad.png": "53c78bd5d268f3b2a7544afae02eb5b0b9486399ad89cc7005950d24e0895ca0",
+    "figures/violaciones.png": "6410b61e04776ed2de10dab4b85440884c6048bc6c292bbdfbbd8645a9b3cfff",
+    "figures/winkler.png": "a3add3d100c7090462403fb3a06f8c7089581ca6cbf0e01396638f1ce47a825a",
+    "informe.md": "3077d2147e668cef9b971b6e45b85ce49dc5b44d449c8e4861a443e6a641344e",
+    "interval_predictions.csv": "426552ec865dac1ef69c2a4c24ad10777a983b951cff7c39653d13e513f8a2a5",
+    "matched_metrics.csv": "3281ac077398e2fff3f9d6095689ccc4b237617b80a78ebc9ecafecbb5f95f98",
+    "metrics.csv": "7432ac162d4d591cb21959b0cc93f8a2abe390e589997103ca70cc26fdd01b5b",
+    "settings_and_sample.csv": "123b94cac890338fc618ffdb51a72f0d10e6aede48e4a617e2a5eccecc54568b",
+    "tail_sensitivity.csv": "384da354efdb186b788ee476fad89ba563df43446a495a9b5295522bc2cd5788"
+  },
+  "cnbs_requested": false,
+  "point_models_refitted": false
+}

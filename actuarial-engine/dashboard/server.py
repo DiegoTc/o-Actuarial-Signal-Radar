@@ -11,16 +11,18 @@ from urllib.parse import urlsplit, parse_qs
 from dashboard.data import Artifacts
 from dashboard.forecast import Forecast, ForecastArtifactError, ForecastInstitutionNotFound, ForecastQueryError, ROUTES
 from dashboard.forecast_monitoring import ForecastMonitoring, MONITOR_ROUTE
+from dashboard.forecast_uncertainty import ForecastUncertainty, ROUTE as UNCERTAINTY_ROUTE
 from dashboard.investigations import Investigations
 from investigation.models import ROOT
 from dashboard.deployment import settings, authenticated, log_event
 
-def create_handler(artifacts=None, jobs=None, config=None, forecast=None, monitoring=None):
+def create_handler(artifacts=None, jobs=None, config=None, forecast=None, monitoring=None, uncertainty=None):
     config=settings() if config is None else config
     store=artifacts
     manager=jobs
     forecast=Forecast() if forecast is None else forecast
     monitoring=ForecastMonitoring() if monitoring is None else monitoring
+    uncertainty=ForecastUncertainty() if uncertainty is None else uncertainty
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args): pass  # never log request bodies/credentials
         def respond(self,status,value):
@@ -47,15 +49,23 @@ def create_handler(artifacts=None, jobs=None, config=None, forecast=None, monito
                 if re.fullmatch(r'/(health|api/(summary|signals|cases|investigations)(/(market|institution_[0-9]{4})_(claims|premiums|ratio)_[0-9]{4}_[0-9]{2})?)',url.path):self.safe_route=url.path
                 if parts==['health'] and not post:return self.respond(200,{'status':'ok'})
                 if not authenticated(self.headers,config):return self.respond(401,{'error':'UNAUTHORIZED'})
-                if url.path in ROUTES or url.path==MONITOR_ROUTE:
+                local_forecast_routes={MONITOR_ROUTE,UNCERTAINTY_ROUTE}
+                if url.path in ROUTES or url.path in local_forecast_routes:
                     self.safe_route=url.path
-                    if url.path==MONITOR_ROUTE and config['production']:
+                    if url.path in local_forecast_routes and config['production']:
                         return self.respond(404,{'error':'NOT_FOUND'})
                     if post:return self.respond(405,{'error':'METHOD_NOT_ALLOWED'})
                     try:
                         filters=parse_qs(url.query,keep_blank_values=True)
-                        result=monitoring.get(filters) if url.path==MONITOR_ROUTE else forecast.get(url.path,filters)
-                        if url.path=='/api/forecast/v3/metadata':result['local_monitoring']=not config['production']
+                        if url.path==MONITOR_ROUTE:
+                            result=monitoring.get(filters)
+                        elif url.path==UNCERTAINTY_ROUTE:
+                            result=uncertainty.get(filters)
+                        else:
+                            result=forecast.get(url.path,filters)
+                            if url.path=='/api/forecast/v3/metadata':
+                                result['local_monitoring']=not config['production']
+                                if not config['production']:result['local_uncertainty']=True
                         return self.respond(200,result)
                     except ForecastQueryError:return self.respond(400,{'error':'INVALID_FORECAST_QUERY'})
                     except ForecastInstitutionNotFound:return self.respond(404,{'error':'FORECAST_INSTITUTION_NOT_FOUND'})
