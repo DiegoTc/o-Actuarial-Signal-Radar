@@ -1,0 +1,179 @@
+"""Contract and failure checks against the retained experiments, entirely offline."""
+import json
+import shutil
+import threading
+import urllib.error
+import urllib.request
+from http.server import ThreadingHTTPServer
+
+import pytest
+
+from dashboard.deployment import settings
+from dashboard.forecast import Forecast, ForecastArtifactError, ROOT, V3, csv_rows, deployment_files, verify_bundle
+from dashboard.server import create_handler
+
+
+class ExistingArtifacts:
+    def summary(self):
+        return {"existing": True}
+
+
+@pytest.fixture
+def serve():
+    servers = []
+
+    def start(root=ROOT, token=None):
+        config = settings({"DASHBOARD_ENV": "production", "DASHBOARD_BACKEND_TOKEN": token}) if token else settings({})
+        handler = create_handler(ExistingArtifacts(), object(), config, Forecast(root))
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        servers.append(server)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        return f"http://127.0.0.1:{server.server_port}"
+
+    yield start
+    for server in servers:
+        server.shutdown()
+        server.server_close()
+
+
+def get(base, path, token=None, method="GET"):
+    headers = {} if token is None else {"Authorization": f"Bearer {token}"}
+    request = urllib.request.Request(base + path, headers=headers, method=method)
+    try:
+        response = urllib.request.urlopen(request, timeout=10)
+    except urllib.error.HTTPError as exc:
+        response = exc
+    with response:
+        assert response.headers["Cache-Control"] == "no-store"
+        return response.status, json.load(response)
+
+
+def test_published_bundles_match_pinned_manifests():
+    verify_bundle()
+    assert V3 + "/direct_market_forecasts.csv" in deployment_files()
+    assert V3 + "/market_forecasts.csv" not in deployment_files()  # Market UI explicitly uses the direct model.
+
+
+@pytest.mark.parametrize("raw", [b"dup,dup\n1,2\n", b"a,b\n1\n", b"a,b\n1,2,3\n", b'a,b\n"unclosed,2\n'])
+def test_strict_csv_rejects_bad_records(raw):
+    if b"unclosed" in raw:
+        import csv
+        error = csv.Error
+    else:
+        error = ForecastArtifactError
+    with pytest.raises(error):
+        csv_rows(raw)
+
+
+def test_metadata_and_existing_api_with_production_auth(serve):
+    secret = "t" * 64
+    base = serve(token=secret)
+    path = "/api/forecast/v3/metadata"
+    assert get(base, path)[0] == 401
+    status, data = get(base, path, secret)
+    assert status == 200
+    assert data["observation_cutoff"] == "2026-09-30"
+    assert data["execution"].startswith("2026-11-18")
+    assert data["targets"] == ["2026-10-31", "2026-11-30", "2026-12-31", "2027-01-31", "2027-02-28", "2027-03-31", "2027-04-30"]
+    assert len(data["snapshot"]["sha256"]) == 64
+    assert "POINT_IN_TIME_NOT_VALIDATED" in data["warnings"]
+    assert get(base, path, secret, "POST")[0] == 405
+    assert get(base, "/api/summary", secret) == (200, {"existing": True})
+
+
+def test_market_uses_direct_forecasts_and_correct_temporal_scenario(serve):
+    base = serve()
+    _, market = get(base, "/api/forecast/v3/market")
+    assert market["series"] == "Nacional" and market["unit"] == "HNL"
+    assert market["model"] == "trend_seasonality"
+    first = market["forecasts"][0]
+    assert first["value"] == pytest.approx(156301899.03250003)
+    assert first["timing"] == "RETROSPECTIVE_COMPLETED_AT_EXECUTION"
+    assert first["interval"]["95"][0] <= first["interval"]["80"][0] <= first["interval"]["80"][1] <= first["interval"]["95"][1]
+    assert market["evaluation"]["coverage_80"] == pytest.approx(.69047619)
+    assert market["evaluation"]["coverage_95"] == pytest.approx(.75396825)
+    assert len(market["history"][-1]["coverage"]["national"]["contributors"]) == 11
+    _, lag = get(base, "/api/forecast/v3/market?scenario=lag_aware")
+    assert lag["training_cutoff"] == "2026-06-30"
+    assert lag["last_observed"] == "2026-09-30"
+    assert lag["forecasts"][0]["value"] != first["value"]
+
+
+def test_currency_filters_keep_negatives_and_missing_intervals(serve):
+    base = serve()
+    _, foreign = get(base, "/api/forecast/v3/market?series=Extranjera")
+    assert foreign["unit"] == "CNBS_PUBLISHED_UNIT_UNVERIFIED"
+    assert any(r["value"] is not None and r["value"] < 0 for r in foreign["history"])
+    assert foreign["forecasts"][0]["interval"]["80"] is not None
+    assert foreign["forecasts"][1]["interval"] == {"80": None, "95": None}
+    assert next(r for r in foreign["history"] if r["date"] == "2024-02-29")["value"] is None
+    _, combined = get(base, "/api/forecast/v3/market?series=Combinado")
+    assert combined["unit"] == "PROVISIONAL_HNL_EQUIVALENT"
+    assert combined["history"][-1]["value"] == pytest.approx(168727984.59)
+    assert set(combined["history"][-1]["coverage"]) == {"national", "foreign"}
+
+
+def test_codes_remain_separate_and_unsupported_forecasts_are_null(serve):
+    base = serve()
+    _, catalog = get(base, "/api/forecast/v3/institutions")
+    assert len(catalog["institutions"]) == 12
+    by_code = {row["code"]: row for row in catalog["institutions"]}
+    assert by_code["0616"]["name"] != by_code["0618"]["name"]
+    _, retired = get(base, "/api/forecast/v3/institution?code=0616")
+    assert retired["last_observed"] == "2019-09-30"
+    assert retired["eligible"] is False and retired["model"] is None
+    assert all(r["value"] is None for r in retired["forecasts"])
+    _, valid = get(base, "/api/forecast/v3/institution?code=0613")
+    assert valid["eligible"] is True and valid["forecasts"][0]["value"] == pytest.approx(11183931.30)
+    assert valid["evaluation"]["n"] == 126
+    _, not_paired = get(base, "/api/forecast/v3/institution?series=Combinado&code=0601")
+    assert not_paired["last_observed"] is None and not not_paired["eligible"]
+    assert get(base, "/api/forecast/v3/institution?code=9999")[0] == 404
+
+
+@pytest.mark.parametrize("query", ["?series=USD", "?scenario=", "?scenario=now", "?series=Nacional&series=Combinado", "?code=0601"])
+def test_invalid_filters_return_400(serve, query):
+    assert get(serve(), "/api/forecast/v3/market" + query) == (400, {"error": "INVALID_FORECAST_QUERY"})
+
+
+def test_method_comparison_uses_matched_cohorts_only(serve):
+    base = serve()
+    _, series = get(base, "/api/forecast/v3/comparison")
+    assert series["status"] == "MATCHED_EVALUATION"
+    rows = {r["method"]: r for r in series["methods"]}
+    assert set(rows) == {"top_down", "bottom_up", "reconciled"}
+    assert {r["unique_targets"] for r in rows.values()} == {18}
+    assert [round(rows[m]["mae"] / 1e6, 2) for m in ("top_down", "bottom_up", "reconciled")] == [7.69, 11.26, 9.16]
+    _, absent = get(base, "/api/forecast/v3/comparison?series=Extranjera")
+    assert absent["status"] == "INSUFFICIENT_INSTITUTIONAL_COVERAGE" and not absent["methods"]
+    assert set(absent["missing_leaves"]) == {"Extranjera:0606", "Extranjera:0615"}
+
+
+def test_legacy_preserves_original_forecast_and_methodology(serve):
+    _, data = get(serve(), "/api/forecast/legacy")
+    assert data["unit"] == "HNL" and data["recommended_model"] == "trend_seasonality"
+    assert data["forecasts"][0]["date"] == "2026-08-31"
+    assert data["forecasts"][0]["value"] == pytest.approx(157402825.05)
+    assert data["forecasts"][-1]["date"] == "2027-02-28"
+    assert data["method_v1"] and data["method_v2"] and data["comparison_v2"]
+
+
+def test_missing_and_tampered_bundle_return_controlled_errors(serve, tmp_path):
+    status, data = get(serve(tmp_path), "/api/forecast/v3/market")
+    assert (status, data) == (503, {"error": "FORECAST_ARTIFACT_UNAVAILABLE"})
+    for filename in deployment_files():
+        if filename.startswith(V3):
+            copy = tmp_path / filename
+            copy.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / filename, copy)
+    base = serve(tmp_path)
+    assert get(base, "/api/forecast/v3/market")[0] == 200
+    direct = tmp_path / V3 / "direct_market_forecasts.csv"
+    with direct.open("a") as file:
+        file.write("\n")
+    assert get(base, "/api/forecast/v3/market") == (503, {"error": "FORECAST_ARTIFACT_UNAVAILABLE"})
+    shutil.copyfile(ROOT / V3 / direct.name, direct)
+    with (tmp_path / V3 / "manifest.json").open("a") as file:
+        file.write(" ")
+    assert get(base, "/api/forecast/v3/metadata")[0] == 503
+    assert get(base, "/api/summary") == (200, {"existing": True})

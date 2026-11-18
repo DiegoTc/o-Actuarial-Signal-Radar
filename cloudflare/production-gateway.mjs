@@ -3,7 +3,9 @@ const BACKEND='https://actuarial-signal-radar-api-production.up.railway.app';
 const json=(status,error)=>Response.json({error},{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 export async function proxyApi(request,env,transport=fetch){
  const url=new URL(request.url);
- if(!/^\/api\/(summary|signals|cases|investigations)(\/[a-zA-Z0-9_]+)?$/.test(url.pathname))return json(404,'NOT_FOUND');
+ const forecast=/^\/api\/forecast\/(legacy|v3\/(metadata|market|institutions|institution|comparison))$/.test(url.pathname);
+ if(!forecast&&!/^\/api\/(summary|signals|cases|investigations)(\/[a-zA-Z0-9_]+)?$/.test(url.pathname))return json(404,'NOT_FOUND');
+ if(forecast&&request.method!=='GET')return json(405,'METHOD_NOT_ALLOWED');
  if(!['GET','POST'].includes(request.method))return json(405,'METHOD_NOT_ALLOWED');
  if(env.PUBLIC_BACKEND_URL!==BACKEND||!env.DASHBOARD_BACKEND_TOKEN)return json(503,'BACKEND_NOT_CONFIGURED');
  const headers=new Headers({'Accept':'application/json','Authorization':'Bearer '+env.DASHBOARD_BACKEND_TOKEN});

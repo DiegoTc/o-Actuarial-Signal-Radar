@@ -4,7 +4,9 @@ const error=(status,code)=>Response.json({error:code},{status,headers:{'Cache-Co
 export async function proxyApi(request,env,transport=fetch){
  const url=new URL(request.url);
  if(env.LOCAL_EXPERIMENT!=='1'||!loopback(url.hostname))return error(403,'LOCAL_EXPERIMENT_ONLY');
- if(!/^\/api\/(summary|signals|cases|investigations)(\/[a-zA-Z0-9_]+)?$/.test(url.pathname))return error(404,'NOT_FOUND');
+ const forecast=/^\/api\/forecast\/(legacy|v3\/(metadata|market|institutions|institution|comparison))$/.test(url.pathname);
+ if(!forecast&&!/^\/api\/(summary|signals|cases|investigations)(\/[a-zA-Z0-9_]+)?$/.test(url.pathname))return error(404,'NOT_FOUND');
+ if(forecast&&request.method!=='GET')return error(405,'METHOD_NOT_ALLOWED');
  if(!['GET','POST'].includes(request.method))return error(405,'METHOD_NOT_ALLOWED');
  if(request.method==='POST'&&(!url.pathname.startsWith('/api/investigations/')||request.headers.get('Origin')!==url.origin))return error(403,'SAME_ORIGIN_REQUIRED');
  let origin;try{origin=new URL(env.API_ORIGIN);}catch{return error(503,'API_ORIGIN_REQUIRED');}

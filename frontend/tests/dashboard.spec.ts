@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
+const base = process.env.DASHBOARD_TEST_URL || 'http://127.0.0.1:3000';
 test('overview, language switch, filters and flagship navigation',async({page})=>{
- await page.goto('http://127.0.0.1:3000');
+ await page.goto(base);
  await expect(page.getByRole('heading',{name:'De los datos a las señales.' ,exact:false})).toBeVisible();
  await expect(page.locator('.count-note').getByText('Sin puntuar: ',{exact:false})).toBeVisible();
  await expect(page.locator('.recharts-surface').first()).toBeVisible();
@@ -10,30 +11,30 @@ test('overview, language switch, filters and flagship navigation',async({page})=
  await page.getByLabel('analysis_level',{exact:true}).selectOption('market');
  await page.getByLabel('adjusted_signal_level',{exact:true}).selectOption('ALERT');
  await expect(page.locator('tbody tr')).toHaveCount(7);
- await page.goto('http://127.0.0.1:3000/cases/market_claims_2025_09');
+ await page.goto(base + '/cases/market_claims_2025_09');
  await page.getByText('Exact values from the saved source',{exact:true}).click();
  await expect(page.getByText('185,377,003.67',{exact:false}).first()).toBeVisible();
  await expect(page.getByRole('button',{name:'Investigate signal',exact:false})).toBeVisible();
- await page.goto('http://127.0.0.1:3000/cases/market_ratio_2025_03');
+ await page.goto(base + '/cases/market_ratio_2025_03');
  await expect(page.getByText('8.61',{exact:true}).first()).toBeVisible();
  await expect(page.getByText('+10.86 pp',{exact:true}).first()).toBeVisible();
  await page.screenshot({path:'../.local/phase5-desktop.png',fullPage:true});
 });
 test('mobile layout fits viewport',async({page})=>{
- await page.setViewportSize({width:390,height:844});await page.goto('http://127.0.0.1:3000');
+ await page.setViewportSize({width:390,height:844});await page.goto(base);
  await expect(page.locator('.stats-grid')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
  await page.screenshot({path:'../.local/phase5-mobile.png',fullPage:true});
 });
 test('pending investigation is displayed without invented findings',async({page})=>{
  await page.route('**/api/investigations/**',route=>route.fulfill({json:{state:'PENDING_AMD_MODEL',human_review_required:true,workflow_id:'offline-test',knowledge_available:true}}));
- await page.goto('http://127.0.0.1:3000/cases/market_claims_2025_09');
+ await page.goto(base + '/cases/market_claims_2025_09');
  await expect(page.getByText('PENDING_AMD_MODEL',{exact:true})).toBeVisible();
  await expect(page.getByText('Señal aceptada por Evolus.',{exact:false})).toBeVisible();
  await expect(page.locator('.result-sections')).toHaveCount(0);
 });
 test('flagship cards explain observed, expected, difference and raw/adjusted',async({page})=>{
- await page.goto('http://127.0.0.1:3000');
+ await page.goto(base);
  const claims=page.locator('[data-case="market_claims_2025_09"]');
  await expect(claims.getByText('Observado',{exact:true})).toBeVisible();
  await expect(claims.getByText('Esperado',{exact:true})).toBeVisible();
@@ -50,7 +51,7 @@ test('flagship cards explain observed, expected, difference and raw/adjusted',as
  await expect(page.getByText('La IA no decide si existe una alerta.',{exact:false})).toBeVisible();
 });
 test('ratio chart and detail separate percentage points from relative percent',async({page})=>{
- await page.goto('http://127.0.0.1:3000/cases/market_ratio_2025_03');
+ await page.goto(base + '/cases/market_ratio_2025_03');
  await expect(page.getByRole('heading',{name:'Diferencia vs esperado (puntos porcentuales)',exact:false})).toBeVisible();
  const chart=page.getByRole('img',{name:'Diferencia vs esperado (puntos porcentuales)',exact:true});
  await expect(chart).toBeVisible();
@@ -66,7 +67,7 @@ test('ratio chart and detail separate percentage points from relative percent',a
 test('mobile flagship and pending status stay readable',async({page})=>{
  await page.setViewportSize({width:390,height:844});
  await page.route('**/api/investigations/**',route=>route.fulfill({json:{state:'PENDING_AMD_MODEL',human_review_required:true,workflow_id:'offline-test',knowledge_available:true}}));
- await page.goto('http://127.0.0.1:3000/cases/market_claims_2025_09');
+ await page.goto(base + '/cases/market_claims_2025_09');
  await expect(page.getByText('Contexto documental verificado',{exact:false})).toBeVisible();
  await expect(page.getByText('Sin hallazgos de IA generados todavía',{exact:false})).toBeVisible();
  await expect(page.locator('.pending-checks')).not.toHaveClass(/error/);
@@ -74,7 +75,7 @@ test('mobile flagship and pending status stay readable',async({page})=>{
  await page.screenshot({path:'../.local/phase51-claims-mobile.png',fullPage:true});
 });
 test('time modes, 2020 unscored spike, year summary and metric preservation',async({page})=>{
- await page.goto('http://127.0.0.1:3000');
+ await page.goto(base);
  await expect(page.getByRole('button',{name:'Histórico',exact:true})).toHaveAttribute('aria-pressed','true');
  await page.getByRole('button',{name:'Por año',exact:true}).click();
  await expect(page.getByLabel('Año',{exact:true})).toHaveValue('2026');
@@ -100,7 +101,7 @@ test('time modes, 2020 unscored spike, year summary and metric preservation',asy
  await page.locator('.year-summary a').click();await expect(page).toHaveURL(/cases\/market_claims_2025_09/);
 });
 test('compare years supports four years, deep links and mobile controls',async({page})=>{
- await page.goto('http://127.0.0.1:3000/?metric=claims&view=compare&years=2023,2024,2025,2026');
+ await page.goto(base + '/?metric=claims&view=compare&years=2023,2024,2025,2026');
  await expect(page.getByRole('button',{name:'Comparar años',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('.year-options input:checked')).toHaveCount(4);
  await expect(page.locator('.compare-legend')).toContainText('2023');
@@ -119,7 +120,7 @@ test('compare years supports four years, deep links and mobile controls',async({
 });
 
 test('year view monthly table does not overflow the page on desktop or mobile',async({page})=>{
- await page.goto('http://127.0.0.1:3000/?metric=claims&view=year&year=2020');
+ await page.goto(base + '/?metric=claims&view=year&year=2020');
  await page.getByText('Detalle mensual',{exact:false}).click();
  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
  await page.setViewportSize({width:390,height:844});
@@ -128,7 +129,7 @@ test('year view monthly table does not overflow the page on desktop or mobile',a
 });
 
 test('2020 availability stages, saved warm-up dates and bilingual explanations',async({page})=>{
- await page.goto('http://127.0.0.1:3000/?metric=claims&view=year&year=2020');
+ await page.goto(base + '/?metric=claims&view=year&year=2020');
  const spike=page.locator('.spike-status');
  await expect(spike).toContainText('2020-11-30');await expect(spike).toContainText('2021-02-01');
  await expect(spike).toContainText('no se clasifica como ALERTA');

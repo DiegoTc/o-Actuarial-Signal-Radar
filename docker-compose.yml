@@ -8,6 +8,7 @@ services:
     environment:
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUNBUFFERED: "1"
+      DASHBOARD_ALLOWED_ORIGINS: "http://localhost:${DASHBOARD_LOCAL_PORT:-3000},http://127.0.0.1:${DASHBOARD_LOCAL_PORT:-3000}"
       INVESTIGATION_PROVIDER: ${INVESTIGATION_PROVIDER:-mock}
       INVESTIGATION_LANGUAGE: ${INVESTIGATION_LANGUAGE:-en}
       INVESTIGATION_TIMEOUT_SECONDS: ${INVESTIGATION_TIMEOUT_SECONDS:-60}
@@ -30,7 +31,7 @@ services:
   frontend:
     build: ./frontend
     ports:
-      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:${DASHBOARD_LOCAL_PORT:-3000}:3000"
     environment:
       DASHBOARD_API_URL: http://app:8001
     depends_on:

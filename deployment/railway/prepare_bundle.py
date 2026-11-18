@@ -10,6 +10,8 @@ import sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/'.local/railway/build'
+sys.path.insert(0,str(ROOT/'actuarial-engine'))
+from dashboard.forecast import deployment_files, verify_bundle
 
 def secret_values():
     result=[]
@@ -22,6 +24,7 @@ def secret_values():
     return result
 
 def build():
+    verify_bundle(ROOT)
     if OUT.exists():shutil.rmtree(OUT)  # Only this script's generated, ignored bundle.
     OUT.mkdir(parents=True)
     paths={'deployment/railway/service-settings.json','deployment/railway/Dockerfile','deployment/railway/requirements.txt',
@@ -33,6 +36,7 @@ def build():
         'reports/investigations/token-factory/verification.json'}
     for folder in ['actuarial-engine','schemas']:
         paths.update(str(f.relative_to(ROOT)) for f in (ROOT/folder).rglob('*') if f.is_file() and '__pycache__' not in f.parts and f.suffix in {'.py','.json'})
+    paths.update(deployment_files())
     knowledge=json.loads((ROOT/'evolus/knowledge/manifest.json').read_text())
     paths.update(doc['path'] for doc in knowledge['documents'])
     selection=json.loads((ROOT/'reports/case-studies/case_selection_manifest.json').read_text())
