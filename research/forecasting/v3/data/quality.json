@@ -1,0 +1,74 @@
+{
+  "selected_source_rows": 1841,
+  "duplicate_source_keys": [],
+  "institution_months": 1155,
+  "market_months": 105,
+  "derivation_status_counts": {
+    "Nacional": {
+      "derived_consecutive_month": 1034,
+      "derived_consecutive_month_review": 21,
+      "derived_january": 98,
+      "blocked_missing_prior_month": 1,
+      "derived_january_review": 1
+    },
+    "Extranjera": {
+      "derived_consecutive_month": 623,
+      "derived_january": 56,
+      "blocked_missing_prior_month": 7
+    }
+  },
+  "negative_increments": {
+    "Nacional": 19,
+    "Extranjera": 71
+  },
+  "name_change_institution_months": 3,
+  "codes_with_internal_reporting_gaps": {
+    "Nacional": [],
+    "Extranjera": [
+      "0606",
+      "0608",
+      "0609",
+      "0615",
+      "0616"
+    ]
+  },
+  "minimum_contiguous_months_screen": 48,
+  "passes_history_screen": {
+    "Nacional": [
+      "0601",
+      "0603",
+      "0604",
+      "0606",
+      "0608",
+      "0609",
+      "0612",
+      "0613",
+      "0615",
+      "0617",
+      "0618"
+    ],
+    "Extranjera": [
+      "0604",
+      "0608",
+      "0609",
+      "0613",
+      "0618"
+    ]
+  },
+  "combined_HNL_status": "blocked_foreign_unit_unverified",
+  "october_2026_all_resource_rows": 0,
+  "october_2026_automobile_rows_by_code": {},
+  "market_partial_coverage_months": {
+    "national": 1,
+    "foreign": 12
+  },
+  "unrecognized_currency_rows": 0,
+  "same_key_comparison_against_october_3": {
+    "status": "compared_supplied_baseline",
+    "changes": [],
+    "current_only_keys": 18,
+    "baseline_only_keys": 0,
+    "ambiguous_common_keys": [],
+    "interpretation": "Changed same-key amounts/labels are observed snapshot differences; no cause or original publication time is inferred. New/deleted keys need separate review."
+  }
+}

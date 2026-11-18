@@ -1,0 +1,128 @@
+{
+  "official_documents": [
+    {
+      "id": "siniestros_dictionary",
+      "url": "https://datos.cnbs.gob.hn/api/3/action/datastore_search?resource_id=b36f83a9-d763-41da-809b-7e379fac990f&limit=0",
+      "final_url": "https://datos.cnbs.gob.hn/api/3/action/datastore_search?resource_id=b36f83a9-d763-41da-809b-7e379fac990f&limit=0",
+      "http_status": 200,
+      "sha256": "df2e5915086b5f6e5ed5abe00b43d054eee235229f2242cac7337f0cd2ae0c86",
+      "file_size": 886,
+      "retrieved_at": "2026-10-03T17:00:17.859152+00:00",
+      "filename": "siniestros_dictionary.json",
+      "retained_local_path": ".local/forecasting/v3/evidence/siniestros_dictionary.json"
+    },
+    {
+      "id": "publication_catalogue",
+      "url": "https://publicaciones.cnbs.gob.hn/Home/FolderContent/Cifras%20Estad%C3%ADsticas%20y%20Financieras%2FPrimas%20y%20Siniestros",
+      "final_url": "https://publicaciones.cnbs.gob.hn/Home/FolderContent/Cifras%20Estad%C3%ADsticas%20y%20Financieras%2FPrimas%20y%20Siniestros",
+      "http_status": 200,
+      "sha256": "a8421464bf0d7ceaf5bf8dd2f5aa38f0afffa816f2189b7c4be9abe422a6ac37",
+      "file_size": 5630,
+      "retrieved_at": "2026-10-03T17:00:18.391006+00:00",
+      "filename": "publication_catalogue.json",
+      "retained_local_path": ".local/forecasting/v3/evidence/publication_catalogue.json"
+    },
+    {
+      "id": "manual_II",
+      "url": "https://www.cnbs.gob.hn/files/segurosNIIF/ManualContableNIIF/3-SeccionII-MC-Seguros-DG.pdf",
+      "final_url": "https://www.cnbs.gob.hn/files/segurosNIIF/ManualContableNIIF/3-SeccionII-MC-Seguros-DG.pdf",
+      "http_status": 200,
+      "sha256": "7e1680faa58892f1586daf98abdd09a73c383dd50715467d501ec5078e01fd63",
+      "file_size": 1091298,
+      "retrieved_at": "2026-10-03T17:00:19.568629+00:00",
+      "filename": "manual_II.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/manual_II.pdf"
+    },
+    {
+      "id": "manual_III",
+      "url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Informaci%C3%B3n%20Financiera%2FManuales%20Contables%20NIIF%2FInstituciones%20de%20Seguros/4.%20Secci%C3%B3n%20III-MC%20Seguros-CGC.pdf",
+      "final_url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Informaci%C3%B3n%20Financiera%2FManuales%20Contables%20NIIF%2FInstituciones%20de%20Seguros/4.%20Secci%C3%B3n%20III-MC%20Seguros-CGC.pdf",
+      "http_status": 200,
+      "sha256": "afaa00472386383c2a93cbb702812fe0bb4838c7a8d8a7c9a971ce5e0e8e9012",
+      "file_size": 4290943,
+      "retrieved_at": "2026-10-03T17:00:20.426371+00:00",
+      "filename": "manual_III.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/manual_III.pdf"
+    },
+    {
+      "id": "manual_V",
+      "url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Informaci%C3%B3n%20Financiera%2FManuales%20Contables%20NIIF%2FInstituciones%20de%20Seguros/6.%20Secci%C3%B3n%20V%20MC%20Seguros%20%20%28Modificado%20Ene%2023%29.pdf",
+      "final_url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Informaci%C3%B3n%20Financiera%2FManuales%20Contables%20NIIF%2FInstituciones%20de%20Seguros/6.%20Secci%C3%B3n%20V%20MC%20Seguros%20%20%28Modificado%20Ene%2023%29.pdf",
+      "http_status": 200,
+      "sha256": "38d629b931e5a2a7cf1a66bd17f8522a49c7be5c692ad59de2eee77d8bbce8be",
+      "file_size": 1430857,
+      "retrieved_at": "2026-10-03T17:00:21.229993+00:00",
+      "filename": "manual_V_2023.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/manual_V_2023.pdf"
+    },
+    {
+      "id": "manual_VI",
+      "url": "https://www.cnbs.gob.hn/files/segurosNIIF/ManualContableNIIF/7-SeccionVI_MC-Seguros-ModEF.pdf",
+      "final_url": "https://www.cnbs.gob.hn/files/segurosNIIF/ManualContableNIIF/7-SeccionVI_MC-Seguros-ModEF.pdf",
+      "http_status": 200,
+      "sha256": "5d4f056b62180e29916ac205a1e41c4140654c680f17c44b884876e9af46ee28",
+      "file_size": 1172653,
+      "retrieved_at": "2026-10-03T17:00:22.267406+00:00",
+      "filename": "manual_VI.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/manual_VI.pdf"
+    },
+    {
+      "id": "manual_VII",
+      "url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Informaci%C3%B3n%20Financiera%2FManuales%20Contables%20NIIF%2FInstituciones%20de%20Seguros/8.%20Secci%C3%B3n%20VII-MC%20Seguros-Anexos.pdf",
+      "final_url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Informaci%C3%B3n%20Financiera%2FManuales%20Contables%20NIIF%2FInstituciones%20de%20Seguros/8.%20Secci%C3%B3n%20VII-MC%20Seguros-Anexos.pdf",
+      "http_status": 200,
+      "sha256": "0e7aec323c4f133c3d9723d7150faa6a9a339fd9ab5454ec8c40f7c1defafa50",
+      "file_size": 126357,
+      "retrieved_at": "2026-10-03T17:00:22.758956+00:00",
+      "filename": "manual_VII.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/manual_VII.pdf"
+    },
+    {
+      "id": "panorama_2022",
+      "url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Publicaciones%2BEstad%C3%ADsticas%2By%2BFinancieras%2FEstudios%2Be%2BInformes%2FPanorama%2Bdel%2BSistema%2BSupervisado/08.%20Boletin%20Panorama%20Sistema%20Supervisado_cifras%20a%20dic.2022.pdf",
+      "final_url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Publicaciones%2BEstad%C3%ADsticas%2By%2BFinancieras%2FEstudios%2Be%2BInformes%2FPanorama%2Bdel%2BSistema%2BSupervisado/08.%20Boletin%20Panorama%20Sistema%20Supervisado_cifras%20a%20dic.2022.pdf",
+      "http_status": 200,
+      "sha256": "ad32e3bdd78d59b419ee0c4195f979bb69bd28522b04caaba4e5653e32cd0ce3",
+      "file_size": 556478,
+      "retrieved_at": "2026-10-03T17:00:24.157654+00:00",
+      "filename": "panorama_2022.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/panorama_2022.pdf"
+    },
+    {
+      "id": "panorama_2023",
+      "url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Publicaciones%2BEstad%C3%ADsticas%2By%2BFinancieras%2FEstudios%2Be%2BInformes%2FPanorama%2Bdel%2BSistema%2BSupervisado/10.%20Boleti%CC%81n%20Panorama%20Sistema%20Supervisado_cifras%20a%20dic_2023.pdf",
+      "final_url": "https://publicaciones.cnbs.gob.hn/Home/Viewer/Publicaciones%2BEstad%C3%ADsticas%2By%2BFinancieras%2FEstudios%2Be%2BInformes%2FPanorama%2Bdel%2BSistema%2BSupervisado/10.%20Boleti%CC%81n%20Panorama%20Sistema%20Supervisado_cifras%20a%20dic_2023.pdf",
+      "http_status": 200,
+      "sha256": "87b309b30270e2b3a82b8d3ce761ee0354bef7dc76c11fd01ff6d3557f626671",
+      "file_size": 575536,
+      "retrieved_at": "2026-10-03T17:00:24.846448+00:00",
+      "filename": "panorama_2023.pdf",
+      "retained_local_path": ".local/forecasting/v3/evidence/panorama_2023.pdf"
+    }
+  ],
+  "excel_candidate": {
+    "filename": "b36f83a9-d763-41da-809b-7e379fac990f (2).xlsx",
+    "sha256": "cbce7c1586638702fccc316ea57f03485bc6747a88bad9dc169a0c05a1355e4e",
+    "status": "2026-08-end-only; not the workbook behind the September screenshot",
+    "rows_2026_08_31": 206,
+    "rows_2026_09_30": 0
+  },
+  "source_snapshots_and_output_hashes": "data/provenance.json",
+  "retained_source_files": {
+    "cnbs-2026-09-observed": {
+      ".local/forecasting/v3/snapshots/cnbs-2026-09-observed/dataset.metadata.json": "cf3f1f5f7488001b3dc8339901011459aad17f32bb8181e059b9f6c756f71c36",
+      ".local/forecasting/v3/snapshots/cnbs-2026-09-observed/receipt.json": "81b8c6138d623602ffc500155e9a167f78864be3dfa693d1ef0f5e0847de57ea",
+      ".local/forecasting/v3/snapshots/cnbs-2026-09-observed/siniestros.csv": "aff0f5a280c116ce3562fe08037eaceceade3ef171fd15bd61087e24c07cc791"
+    },
+    "cnbs-20261118T024723051050Z-aff0f5a280c1": {
+      ".local/forecasting/v3/snapshots/cnbs-20261118T024723051050Z-aff0f5a280c1/dataset.metadata.json": "cf3f1f5f7488001b3dc8339901011459aad17f32bb8181e059b9f6c756f71c36",
+      ".local/forecasting/v3/snapshots/cnbs-20261118T024723051050Z-aff0f5a280c1/receipt.json": "6d4df2a9fc1e8670440857cfe2712e9510c594c9d1352706ab1cc0f79d0e12ff",
+      ".local/forecasting/v3/snapshots/cnbs-20261118T024723051050Z-aff0f5a280c1/siniestros.csv": "aff0f5a280c116ce3562fe08037eaceceade3ef171fd15bd61087e24c07cc791"
+    },
+    "retained-2026-10-03": {
+      ".local/forecasting/v3/snapshots/retained-2026-10-03/dataset.metadata.json": "cf3f1f5f7488001b3dc8339901011459aad17f32bb8181e059b9f6c756f71c36",
+      ".local/forecasting/v3/snapshots/retained-2026-10-03/receipt.json": "1b1f83c25f4ad63eb456705d025a23dbd4d487f1b30dcbde3fa38953ccfc7cf9",
+      ".local/forecasting/v3/snapshots/retained-2026-10-03/siniestros.csv": "7b92116c301279b38fc2fa1c6d531e5a2d8000466f0a9bf716e1a51144e4e5c5"
+    }
+  }
+}

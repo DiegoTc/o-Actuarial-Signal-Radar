@@ -1,0 +1,217 @@
+{
+  "cnbs-20261118T024723051050Z-aff0f5a280c1": {
+    "Nacional": {
+      "august_balance_raw_units": "1198916823.55000004",
+      "september_balance_raw_units": "1353379667.52",
+      "september_increment_raw_units": "154462843.96999996",
+      "august_reporter_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ],
+      "september_reporter_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ],
+      "september_contributing_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ]
+    },
+    "Extranjera": {
+      "august_balance_raw_units": "85236191.60",
+      "september_balance_raw_units": "99501332.22",
+      "september_increment_raw_units": "14265140.62",
+      "august_reporter_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ],
+      "september_reporter_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ],
+      "september_contributing_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ]
+    },
+    "arithmetic_sum_unverified_unit": {
+      "august_balance_raw_units": "1284153015.15000004",
+      "september_balance_raw_units": "1452880999.74",
+      "september_increment_raw_units": "168727984.58999996"
+    },
+    "excel_cumulative_as_supplied": "1453922837.74",
+    "excel_minus_cnbs_arithmetic_sum": "1041838.00"
+  },
+  "cnbs-2026-09-observed": {
+    "Nacional": {
+      "august_balance_raw_units": "1198916823.55000004",
+      "september_balance_raw_units": "1353379667.52",
+      "september_increment_raw_units": "154462843.96999996",
+      "august_reporter_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ],
+      "september_reporter_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ],
+      "september_contributing_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ]
+    },
+    "Extranjera": {
+      "august_balance_raw_units": "85236191.60",
+      "september_balance_raw_units": "99501332.22",
+      "september_increment_raw_units": "14265140.62",
+      "august_reporter_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ],
+      "september_reporter_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ],
+      "september_contributing_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ]
+    },
+    "arithmetic_sum_unverified_unit": {
+      "august_balance_raw_units": "1284153015.15000004",
+      "september_balance_raw_units": "1452880999.74",
+      "september_increment_raw_units": "168727984.58999996"
+    },
+    "excel_cumulative_as_supplied": "1453922837.74",
+    "excel_minus_cnbs_arithmetic_sum": "1041838.00"
+  },
+  "retained-2026-10-03": {
+    "Nacional": {
+      "august_balance_raw_units": "1198916823.55000004",
+      "september_balance_raw_units": null,
+      "september_increment_raw_units": null,
+      "august_reporter_codes": [
+        "0601",
+        "0603",
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0612",
+        "0613",
+        "0615",
+        "0617",
+        "0618"
+      ],
+      "september_reporter_codes": [],
+      "september_contributing_codes": []
+    },
+    "Extranjera": {
+      "august_balance_raw_units": "85236191.60",
+      "september_balance_raw_units": null,
+      "september_increment_raw_units": null,
+      "august_reporter_codes": [
+        "0604",
+        "0606",
+        "0608",
+        "0609",
+        "0613",
+        "0615",
+        "0618"
+      ],
+      "september_reporter_codes": [],
+      "september_contributing_codes": []
+    },
+    "arithmetic_sum_unverified_unit": {
+      "august_balance_raw_units": "1284153015.15000004",
+      "september_balance_raw_units": null,
+      "september_increment_raw_units": null
+    },
+    "excel_cumulative_as_supplied": "1453922837.74",
+    "excel_minus_cnbs_arithmetic_sum": null
+  }
+}
