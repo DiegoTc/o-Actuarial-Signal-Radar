@@ -1,0 +1,10 @@
+........................................................................ [ 49%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+=============================== warnings summary ===============================
+monitoring/tests/test_monitoring.py: 36 warnings
+  /Users/diegoturcios/Documents/Personal/o-Actuarial-Signal-Radar/.local/forecasting/venv/lib/python3.12/site-packages/matplotlib/dates.py:328: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    NaT_int = np.datetime64('NaT').astype(np.int64)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+145 passed, 1 deselected, 36 warnings in 37.77s

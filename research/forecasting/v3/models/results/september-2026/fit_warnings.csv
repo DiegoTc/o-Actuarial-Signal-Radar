@@ -1,0 +1,1061 @@
+series,code,scenario,origin,model,latest_allowed_observation,latest_training_simulated_availability,training_start,training_n,training_gap_months,warnings
+Nacional,0601,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0601,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0601,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0601,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0601,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0601,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0603,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0603,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0603,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0603,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0603,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0604,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0604,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0604,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0604,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0604,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0606,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0606,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0606,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0606,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0606,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0608,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0608,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0608,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0608,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0608,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0609,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0609,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0609,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0609,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0609,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0612,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0612,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0612,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0612,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2025-03-31,sarima,2025-03-31,2025-06-01,2018-01-31,87,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2025-06-30,sarima,2025-06-30,2025-09-01,2018-01-31,90,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2025-06-30,sarima,2025-03-31,2025-06-01,2018-01-31,87,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2025-07-31,sarima,2025-07-31,2025-10-01,2018-01-31,91,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2025-09-30,sarima,2025-06-30,2025-09-01,2018-01-31,90,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2025-10-31,sarima,2025-07-31,2025-10-01,2018-01-31,91,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2026-03-31,sarima,2026-03-31,2026-06-01,2018-01-31,99,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2026-04-30,sarima,2026-04-30,2026-07-01,2018-01-31,100,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2026-05-31,sarima,2026-05-31,2026-08-01,2018-01-31,101,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2026-06-30,sarima,2026-03-31,2026-06-01,2018-01-31,99,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2026-07-31,sarima,2026-07-31,2026-10-01,2018-01-31,103,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2026-07-31,sarima,2026-04-30,2026-07-01,2018-01-31,100,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2026-08-31,sarima,2026-08-31,2026-11-01,2018-01-31,104,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,lag_aware,2026-08-31,sarima,2026-05-31,2026-08-01,2018-01-31,101,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0612,reporting_cutoff,2026-09-30,sarima,2026-09-30,2026-12-01,2018-01-31,105,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0613,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0613,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0613,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0613,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0613,reporting_cutoff,2026-09-30,sarima,2026-09-30,2026-12-01,2018-01-31,105,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0615,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0615,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0615,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0615,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2018-01-31,73,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2018-01-31,74,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2018-01-31,75,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-04-30,sarima,2024-04-30,2024-07-01,2018-01-31,76,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2018-01-31,73,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2018-01-31,77,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2018-01-31,74,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2018-01-31,78,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2018-01-31,75,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2018-01-31,79,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-07-31,sarima,2024-04-30,2024-07-01,2018-01-31,76,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2018-01-31,80,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2018-01-31,77,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-09-30,sarima,2024-09-30,2024-12-01,2018-01-31,81,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2018-01-31,78,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2018-01-31,82,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2018-01-31,79,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2018-01-31,83,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2018-01-31,80,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2024-12-31,sarima,2024-12-31,2025-03-01,2018-01-31,84,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2024-12-31,sarima,2024-09-30,2024-12-01,2018-01-31,81,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-01-31,sarima,2025-01-31,2025-04-01,2018-01-31,85,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2018-01-31,82,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-02-28,sarima,2025-02-28,2025-05-01,2018-01-31,86,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2018-01-31,83,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-03-31,sarima,2025-03-31,2025-06-01,2018-01-31,87,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-03-31,sarima,2024-12-31,2025-03-01,2018-01-31,84,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-04-30,sarima,2025-04-30,2025-07-01,2018-01-31,88,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-04-30,sarima,2025-01-31,2025-04-01,2018-01-31,85,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-05-31,sarima,2025-05-31,2025-08-01,2018-01-31,89,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-05-31,sarima,2025-02-28,2025-05-01,2018-01-31,86,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-06-30,sarima,2025-06-30,2025-09-01,2018-01-31,90,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-06-30,sarima,2025-03-31,2025-06-01,2018-01-31,87,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-07-31,sarima,2025-07-31,2025-10-01,2018-01-31,91,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-07-31,sarima,2025-04-30,2025-07-01,2018-01-31,88,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-08-31,sarima,2025-08-31,2025-11-01,2018-01-31,92,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-08-31,sarima,2025-05-31,2025-08-01,2018-01-31,89,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-09-30,sarima,2025-09-30,2025-12-01,2018-01-31,93,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-09-30,sarima,2025-06-30,2025-09-01,2018-01-31,90,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-10-31,sarima,2025-10-31,2026-01-01,2018-01-31,94,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-10-31,sarima,2025-07-31,2025-10-01,2018-01-31,91,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-11-30,sarima,2025-11-30,2026-02-01,2018-01-31,95,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-11-30,sarima,2025-08-31,2025-11-01,2018-01-31,92,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2025-12-31,sarima,2025-12-31,2026-03-01,2018-01-31,96,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2025-12-31,sarima,2025-09-30,2025-12-01,2018-01-31,93,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-01-31,sarima,2026-01-31,2026-04-01,2018-01-31,97,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-01-31,sarima,2025-10-31,2026-01-01,2018-01-31,94,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-02-28,sarima,2026-02-28,2026-05-01,2018-01-31,98,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-02-28,sarima,2025-11-30,2026-02-01,2018-01-31,95,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-03-31,sarima,2026-03-31,2026-06-01,2018-01-31,99,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-03-31,sarima,2025-12-31,2026-03-01,2018-01-31,96,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-04-30,sarima,2026-04-30,2026-07-01,2018-01-31,100,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-04-30,sarima,2026-01-31,2026-04-01,2018-01-31,97,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-05-31,sarima,2026-05-31,2026-08-01,2018-01-31,101,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-05-31,sarima,2026-02-28,2026-05-01,2018-01-31,98,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-06-30,sarima,2026-06-30,2026-09-01,2018-01-31,102,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-06-30,sarima,2026-03-31,2026-06-01,2018-01-31,99,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-07-31,sarima,2026-07-31,2026-10-01,2018-01-31,103,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-07-31,sarima,2026-04-30,2026-07-01,2018-01-31,100,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-08-31,sarima,2026-08-31,2026-11-01,2018-01-31,104,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-08-31,sarima,2026-05-31,2026-08-01,2018-01-31,101,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,reporting_cutoff,2026-09-30,sarima,2026-09-30,2026-12-01,2018-01-31,105,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0615,lag_aware,2026-09-30,sarima,2026-06-30,2026-09-01,2018-01-31,102,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0617,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0617,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0617,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0617,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0617,reporting_cutoff,2025-10-31,sarima,2025-10-31,2026-01-01,2018-01-31,94,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0617,lag_aware,2026-01-31,sarima,2025-10-31,2026-01-01,2018-01-31,94,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2019-11-30,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0618,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2019-11-30,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0618,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2019-11-30,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2019-11-30,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2019-11-30,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0618,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2019-11-30,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2019-11-30,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,0618,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2019-11-30,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2019-11-30,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-04-30,sarima,2024-04-30,2024-07-01,2019-11-30,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2019-11-30,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2019-11-30,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2019-11-30,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2019-11-30,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2019-11-30,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2019-11-30,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-07-31,sarima,2024-04-30,2024-07-01,2019-11-30,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2019-11-30,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2019-11-30,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-09-30,sarima,2024-09-30,2024-12-01,2019-11-30,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2019-11-30,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2019-11-30,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2019-11-30,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2019-11-30,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2019-11-30,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,reporting_cutoff,2024-12-31,sarima,2024-12-31,2025-03-01,2019-11-30,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2024-12-31,sarima,2024-09-30,2024-12-01,2019-11-30,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2019-11-30,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2019-11-30,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,0618,lag_aware,2025-03-31,sarima,2024-12-31,2025-03-01,2019-11-30,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,48,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,49,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,50,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,51,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,48,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,52,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,49,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,53,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,50,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,54,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,51,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,55,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,52,1,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Nacional,MERCADO,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,56,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,53,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,57,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,54,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,58,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,55,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,59,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,56,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,60,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,57,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,61,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,58,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,62,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,59,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,63,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,60,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,64,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,61,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,62,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,63,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Nacional,MERCADO,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,64,1,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0604,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0604,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0604,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0604,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0604,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2019-07-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0608,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2019-07-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0608,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2019-07-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2019-07-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2019-07-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0608,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2019-07-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2019-07-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0608,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2019-07-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2019-07-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2019-07-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2019-07-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2019-07-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2019-07-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2019-07-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2019-07-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2019-07-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2019-07-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-04-30,sarima,2024-04-30,2024-07-01,2019-07-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2019-07-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2019-07-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2019-07-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2019-07-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2019-07-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2019-07-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-07-31,sarima,2024-04-30,2024-07-01,2019-07-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2019-07-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2019-07-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2019-07-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2019-07-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0608,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2019-07-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0609,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0609,reporting_cutoff,2026-02-28,sarima,2026-02-28,2026-05-01,2022-03-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0609,reporting_cutoff,2026-03-31,sarima,2026-03-31,2026-06-01,2022-03-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0609,reporting_cutoff,2026-04-30,sarima,2026-04-30,2026-07-01,2022-03-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,reporting_cutoff,2026-05-31,sarima,2026-05-31,2026-08-01,2022-03-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,lag_aware,2026-05-31,sarima,2026-02-28,2026-05-01,2022-03-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0609,reporting_cutoff,2026-06-30,sarima,2026-06-30,2026-09-01,2022-03-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,lag_aware,2026-06-30,sarima,2026-03-31,2026-06-01,2022-03-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0609,reporting_cutoff,2026-07-31,sarima,2026-07-31,2026-10-01,2022-03-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,lag_aware,2026-07-31,sarima,2026-04-30,2026-07-01,2022-03-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,reporting_cutoff,2026-08-31,sarima,2026-08-31,2026-11-01,2022-03-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,lag_aware,2026-08-31,sarima,2026-05-31,2026-08-01,2022-03-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0609,lag_aware,2026-09-30,sarima,2026-06-30,2026-09-01,2022-03-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0613,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0613,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0613,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0613,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2018-01-31,73,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2018-01-31,74,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2018-01-31,75,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2018-01-31,73,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2018-01-31,74,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0613,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2018-01-31,75,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0615,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0615,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0615,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0615,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0615,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2019-11-30,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0618,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2019-11-30,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0618,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2019-11-30,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2019-11-30,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2019-11-30,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0618,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2019-11-30,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2019-11-30,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,0618,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2019-11-30,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2019-11-30,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-04-30,sarima,2024-04-30,2024-07-01,2019-11-30,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2019-11-30,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2019-11-30,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2019-11-30,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2019-11-30,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2019-11-30,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2019-11-30,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-07-31,sarima,2024-04-30,2024-07-01,2019-11-30,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2019-11-30,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2019-11-30,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-09-30,sarima,2024-09-30,2024-12-01,2019-11-30,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2019-11-30,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2019-11-30,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2019-11-30,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2019-11-30,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2019-11-30,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2024-12-31,sarima,2024-09-30,2024-12-01,2019-11-30,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2019-11-30,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2019-11-30,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-03-31,sarima,2025-03-31,2025-06-01,2019-11-30,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-04-30,sarima,2025-04-30,2025-07-01,2019-11-30,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-05-31,sarima,2025-05-31,2025-08-01,2019-11-30,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-06-30,sarima,2025-06-30,2025-09-01,2019-11-30,68,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-06-30,sarima,2025-03-31,2025-06-01,2019-11-30,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-07-31,sarima,2025-07-31,2025-10-01,2019-11-30,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-07-31,sarima,2025-04-30,2025-07-01,2019-11-30,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-08-31,sarima,2025-08-31,2025-11-01,2019-11-30,70,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-08-31,sarima,2025-05-31,2025-08-01,2019-11-30,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-09-30,sarima,2025-09-30,2025-12-01,2019-11-30,71,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-09-30,sarima,2025-06-30,2025-09-01,2019-11-30,68,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-10-31,sarima,2025-10-31,2026-01-01,2019-11-30,72,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-10-31,sarima,2025-07-31,2025-10-01,2019-11-30,69,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,reporting_cutoff,2025-11-30,sarima,2025-11-30,2026-02-01,2019-11-30,73,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-11-30,sarima,2025-08-31,2025-11-01,2019-11-30,70,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2025-12-31,sarima,2025-09-30,2025-12-01,2019-11-30,71,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2026-01-31,sarima,2025-10-31,2026-01-01,2019-11-30,72,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,0618,lag_aware,2026-02-28,sarima,2025-11-30,2026-02-01,2019-11-30,73,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,48,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,49,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,50,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,51,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,48,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,52,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,49,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,53,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,50,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,54,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,51,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,55,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,52,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,56,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,53,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,57,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,54,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,58,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,55,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,59,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,56,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,60,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,57,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,61,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,58,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2018-01-31,62,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,59,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,63,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,60,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2018-01-31,64,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,61,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2018-01-31,62,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,63,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2018-01-31,64,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2018-01-31,65,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2018-01-31,66,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2018-01-31,67,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2018-01-31,68,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2018-01-31,65,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-09-30,sarima,2024-09-30,2024-12-01,2018-01-31,69,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2018-01-31,66,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2018-01-31,70,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2018-01-31,67,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Extranjera,MERCADO,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2018-01-31,71,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2018-01-31,68,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2024-12-31,sarima,2024-12-31,2025-03-01,2018-01-31,72,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2024-12-31,sarima,2024-09-30,2024-12-01,2018-01-31,69,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-01-31,sarima,2025-01-31,2025-04-01,2018-01-31,73,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2018-01-31,70,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-02-28,sarima,2025-02-28,2025-05-01,2018-01-31,74,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2018-01-31,71,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-03-31,sarima,2025-03-31,2025-06-01,2018-01-31,75,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-03-31,sarima,2024-12-31,2025-03-01,2018-01-31,72,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-04-30,sarima,2025-04-30,2025-07-01,2018-01-31,76,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-04-30,sarima,2025-01-31,2025-04-01,2018-01-31,73,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-05-31,sarima,2025-05-31,2025-08-01,2018-01-31,77,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-05-31,sarima,2025-02-28,2025-05-01,2018-01-31,74,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-06-30,sarima,2025-06-30,2025-09-01,2018-01-31,78,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-06-30,sarima,2025-03-31,2025-06-01,2018-01-31,75,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-07-31,sarima,2025-07-31,2025-10-01,2018-01-31,79,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-07-31,sarima,2025-04-30,2025-07-01,2018-01-31,76,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-08-31,sarima,2025-08-31,2025-11-01,2018-01-31,80,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-08-31,sarima,2025-05-31,2025-08-01,2018-01-31,77,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-09-30,sarima,2025-09-30,2025-12-01,2018-01-31,81,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-09-30,sarima,2025-06-30,2025-09-01,2018-01-31,78,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-10-31,sarima,2025-10-31,2026-01-01,2018-01-31,82,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-10-31,sarima,2025-07-31,2025-10-01,2018-01-31,79,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-11-30,sarima,2025-11-30,2026-02-01,2018-01-31,83,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-11-30,sarima,2025-08-31,2025-11-01,2018-01-31,80,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2025-12-31,sarima,2025-12-31,2026-03-01,2018-01-31,84,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2025-12-31,sarima,2025-09-30,2025-12-01,2018-01-31,81,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2026-01-31,sarima,2025-10-31,2026-01-01,2018-01-31,82,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2026-02-28,sarima,2026-02-28,2026-05-01,2018-01-31,86,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2026-02-28,sarima,2025-11-30,2026-02-01,2018-01-31,83,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2026-03-31,sarima,2026-03-31,2026-06-01,2018-01-31,87,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2026-03-31,sarima,2025-12-31,2026-03-01,2018-01-31,84,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,reporting_cutoff,2026-04-30,sarima,2026-04-30,2026-07-01,2018-01-31,88,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2026-05-31,sarima,2026-02-28,2026-05-01,2018-01-31,86,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2026-06-30,sarima,2026-03-31,2026-06-01,2018-01-31,87,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Extranjera,MERCADO,lag_aware,2026-07-31,sarima,2026-04-30,2026-07-01,2018-01-31,88,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0604,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0604,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0604,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0604,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0604,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2019-07-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0608,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2019-07-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0608,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2019-07-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2019-07-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2019-07-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0608,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2019-07-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2019-07-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0608,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2019-07-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2019-07-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2019-07-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2019-07-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2019-07-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2019-07-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2019-07-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2019-07-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2019-07-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2019-07-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-04-30,sarima,2024-04-30,2024-07-01,2019-07-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2019-07-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2019-07-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2019-07-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2019-07-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2019-07-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2019-07-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-07-31,sarima,2024-04-30,2024-07-01,2019-07-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2019-07-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2019-07-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2019-07-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2019-07-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2019-07-31,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2024-12-31,sarima,2024-12-31,2025-03-01,2019-07-31,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,reporting_cutoff,2025-01-31,sarima,2025-01-31,2025-04-01,2019-07-31,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2019-07-31,64,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2019-07-31,65,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2025-03-31,sarima,2024-12-31,2025-03-01,2019-07-31,66,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0608,lag_aware,2025-04-30,sarima,2025-01-31,2025-04-01,2019-07-31,67,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0609,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0609,reporting_cutoff,2026-02-28,sarima,2026-02-28,2026-05-01,2022-03-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0609,reporting_cutoff,2026-03-31,sarima,2026-03-31,2026-06-01,2022-03-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0609,reporting_cutoff,2026-04-30,sarima,2026-04-30,2026-07-01,2022-03-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,reporting_cutoff,2026-05-31,sarima,2026-05-31,2026-08-01,2022-03-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,lag_aware,2026-05-31,sarima,2026-02-28,2026-05-01,2022-03-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0609,reporting_cutoff,2026-06-30,sarima,2026-06-30,2026-09-01,2022-03-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,lag_aware,2026-06-30,sarima,2026-03-31,2026-06-01,2022-03-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0609,reporting_cutoff,2026-07-31,sarima,2026-07-31,2026-10-01,2022-03-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,lag_aware,2026-07-31,sarima,2026-04-30,2026-07-01,2022-03-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,reporting_cutoff,2026-08-31,sarima,2026-08-31,2026-11-01,2022-03-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,lag_aware,2026-08-31,sarima,2026-05-31,2026-08-01,2022-03-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,reporting_cutoff,2026-09-30,sarima,2026-09-30,2026-12-01,2022-03-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0609,lag_aware,2026-09-30,sarima,2026-06-30,2026-09-01,2022-03-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0613,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0613,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0613,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0613,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0613,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2021-12-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0615,reporting_cutoff,2022-01-31,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0615,reporting_cutoff,2022-02-28,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-03-31,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-03-31,sarima,2021-12-31,2022-03-01,2018-01-31,48,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0615,reporting_cutoff,2022-04-30,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-04-30,sarima,2022-01-31,2022-04-01,2018-01-31,49,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0615,reporting_cutoff,2022-05-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-05-31,sarima,2022-02-28,2022-05-01,2018-01-31,50,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-06-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-06-30,sarima,2022-03-31,2022-06-01,2018-01-31,51,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-07-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-07-31,sarima,2022-04-30,2022-07-01,2018-01-31,52,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-08-31,sarima,2022-05-31,2022-08-01,2018-01-31,53,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-09-30,sarima,2022-06-30,2022-09-01,2018-01-31,54,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-10-31,sarima,2022-07-31,2022-10-01,2018-01-31,55,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,56,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,57,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,58,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,59,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,60,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,62,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,63,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,64,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,65,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,66,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,67,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,68,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,69,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2018-01-31,70,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0615,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,71,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0615,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2018-01-31,72,0,Non-invertible starting MA parameters found. Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2019-11-30,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0618,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2019-11-30,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0618,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2019-11-30,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-01-31,sarima,2024-01-31,2024-04-01,2019-11-30,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2019-11-30,48,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0618,reporting_cutoff,2024-02-29,sarima,2024-02-29,2024-05-01,2019-11-30,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2019-11-30,49,0,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,0618,reporting_cutoff,2024-03-31,sarima,2024-03-31,2024-06-01,2019-11-30,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2019-11-30,50,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-04-30,sarima,2024-04-30,2024-07-01,2019-11-30,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-04-30,sarima,2024-01-31,2024-04-01,2019-11-30,51,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2019-11-30,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-05-31,sarima,2024-02-29,2024-05-01,2019-11-30,52,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2019-11-30,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-06-30,sarima,2024-03-31,2024-06-01,2019-11-30,53,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2019-11-30,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-07-31,sarima,2024-04-30,2024-07-01,2019-11-30,54,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2019-11-30,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2019-11-30,55,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-09-30,sarima,2024-09-30,2024-12-01,2019-11-30,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2019-11-30,56,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2019-11-30,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2019-11-30,57,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2019-11-30,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2019-11-30,58,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,reporting_cutoff,2024-12-31,sarima,2024-12-31,2025-03-01,2019-11-30,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2024-12-31,sarima,2024-09-30,2024-12-01,2019-11-30,59,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2019-11-30,60,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2019-11-30,61,0,Non-invertible starting MA parameters found. Using zeros as starting parameters. | Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,0618,lag_aware,2025-03-31,sarima,2024-12-31,2025-03-01,2019-11-30,62,0,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2022-08-31,sarima,2022-08-31,2022-11-01,2018-01-31,48,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2022-09-30,sarima,2022-09-30,2022-12-01,2018-01-31,49,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2022-10-31,sarima,2022-10-31,2023-01-01,2018-01-31,50,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2022-11-30,sarima,2022-11-30,2023-02-01,2018-01-31,51,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2022-11-30,sarima,2022-08-31,2022-11-01,2018-01-31,48,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2022-12-31,sarima,2022-12-31,2023-03-01,2018-01-31,52,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2022-12-31,sarima,2022-09-30,2022-12-01,2018-01-31,49,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-01-31,sarima,2023-01-31,2023-04-01,2018-01-31,53,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-01-31,sarima,2022-10-31,2023-01-01,2018-01-31,50,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-02-28,sarima,2023-02-28,2023-05-01,2018-01-31,54,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-02-28,sarima,2022-11-30,2023-02-01,2018-01-31,51,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-03-31,sarima,2023-03-31,2023-06-01,2018-01-31,55,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-03-31,sarima,2022-12-31,2023-03-01,2018-01-31,52,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-04-30,sarima,2023-04-30,2023-07-01,2018-01-31,56,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-04-30,sarima,2023-01-31,2023-04-01,2018-01-31,53,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-05-31,sarima,2023-05-31,2023-08-01,2018-01-31,57,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-05-31,sarima,2023-02-28,2023-05-01,2018-01-31,54,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-06-30,sarima,2023-06-30,2023-09-01,2018-01-31,58,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-06-30,sarima,2023-03-31,2023-06-01,2018-01-31,55,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-07-31,sarima,2023-07-31,2023-10-01,2018-01-31,59,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-07-31,sarima,2023-04-30,2023-07-01,2018-01-31,56,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-08-31,sarima,2023-08-31,2023-11-01,2018-01-31,60,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-08-31,sarima,2023-05-31,2023-08-01,2018-01-31,57,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-09-30,sarima,2023-09-30,2023-12-01,2018-01-31,61,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-09-30,sarima,2023-06-30,2023-09-01,2018-01-31,58,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-10-31,sarima,2023-10-31,2024-01-01,2018-01-31,62,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-10-31,sarima,2023-07-31,2023-10-01,2018-01-31,59,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-11-30,sarima,2023-11-30,2024-02-01,2018-01-31,63,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-11-30,sarima,2023-08-31,2023-11-01,2018-01-31,60,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2023-12-31,sarima,2023-12-31,2024-03-01,2018-01-31,64,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2023-12-31,sarima,2023-09-30,2023-12-01,2018-01-31,61,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2024-01-31,sarima,2023-10-31,2024-01-01,2018-01-31,62,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2024-02-29,sarima,2023-11-30,2024-02-01,2018-01-31,63,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,lag_aware,2024-03-31,sarima,2023-12-31,2024-03-01,2018-01-31,64,8,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-05-31,sarima,2024-05-31,2024-08-01,2018-01-31,65,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-06-30,sarima,2024-06-30,2024-09-01,2018-01-31,66,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-07-31,sarima,2024-07-31,2024-10-01,2018-01-31,67,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-08-31,sarima,2024-08-31,2024-11-01,2018-01-31,68,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2024-08-31,sarima,2024-05-31,2024-08-01,2018-01-31,65,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-09-30,sarima,2024-09-30,2024-12-01,2018-01-31,69,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2024-09-30,sarima,2024-06-30,2024-09-01,2018-01-31,66,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-10-31,sarima,2024-10-31,2025-01-01,2018-01-31,70,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2024-10-31,sarima,2024-07-31,2024-10-01,2018-01-31,67,12,Too few observations to estimate starting parameters for seasonal ARMA. All parameters except for variances will be set to zeros.
+Combinado,MERCADO,reporting_cutoff,2024-11-30,sarima,2024-11-30,2025-02-01,2018-01-31,71,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2024-11-30,sarima,2024-08-31,2024-11-01,2018-01-31,68,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2024-12-31,sarima,2024-12-31,2025-03-01,2018-01-31,72,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2024-12-31,sarima,2024-09-30,2024-12-01,2018-01-31,69,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-01-31,sarima,2025-01-31,2025-04-01,2018-01-31,73,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-01-31,sarima,2024-10-31,2025-01-01,2018-01-31,70,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-02-28,sarima,2025-02-28,2025-05-01,2018-01-31,74,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-02-28,sarima,2024-11-30,2025-02-01,2018-01-31,71,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-03-31,sarima,2025-03-31,2025-06-01,2018-01-31,75,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-03-31,sarima,2024-12-31,2025-03-01,2018-01-31,72,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-04-30,sarima,2025-04-30,2025-07-01,2018-01-31,76,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-04-30,sarima,2025-01-31,2025-04-01,2018-01-31,73,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-05-31,sarima,2025-05-31,2025-08-01,2018-01-31,77,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-05-31,sarima,2025-02-28,2025-05-01,2018-01-31,74,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-06-30,sarima,2025-06-30,2025-09-01,2018-01-31,78,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-06-30,sarima,2025-03-31,2025-06-01,2018-01-31,75,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-07-31,sarima,2025-07-31,2025-10-01,2018-01-31,79,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-07-31,sarima,2025-04-30,2025-07-01,2018-01-31,76,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-08-31,sarima,2025-08-31,2025-11-01,2018-01-31,80,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-08-31,sarima,2025-05-31,2025-08-01,2018-01-31,77,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-09-30,sarima,2025-09-30,2025-12-01,2018-01-31,81,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-09-30,sarima,2025-06-30,2025-09-01,2018-01-31,78,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-10-31,sarima,2025-10-31,2026-01-01,2018-01-31,82,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-10-31,sarima,2025-07-31,2025-10-01,2018-01-31,79,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-11-30,sarima,2025-11-30,2026-02-01,2018-01-31,83,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-11-30,sarima,2025-08-31,2025-11-01,2018-01-31,80,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,reporting_cutoff,2025-12-31,sarima,2025-12-31,2026-03-01,2018-01-31,84,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2025-12-31,sarima,2025-09-30,2025-12-01,2018-01-31,81,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2026-01-31,sarima,2025-10-31,2026-01-01,2018-01-31,82,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2026-02-28,sarima,2025-11-30,2026-02-01,2018-01-31,83,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
+Combinado,MERCADO,lag_aware,2026-03-31,sarima,2025-12-31,2026-03-01,2018-01-31,84,12,Non-invertible starting seasonal moving average Using zeros as starting parameters.
