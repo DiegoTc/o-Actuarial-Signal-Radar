@@ -7,6 +7,7 @@ import {
   type Comparison, type Forecast, type Institution, type Metadata, type Scenario, type Series,
 } from '../../../lib/forecast';
 import {ForecastChart, ForecastShell, ForecastTable, LoadStatus} from '../forecast-shared';
+import {MonitoringView} from './monitoring-view';
 
 const api = '/api/forecast/v3';
 const sideLabels: Record<string, string> = {national: 'Nacional', foreign: 'Extranjera'};
@@ -152,14 +153,16 @@ export function ForecastView() {
   const [series, setSeries] = useState<Series>('Nacional');
   const [scenario, setScenario] = useState<Scenario>('reporting_cutoff');
   const [institution, setInstitution] = useState('');
-  const [comparison, setComparison] = useState(false);
+  const [view, setView] = useState<'forecast' | 'comparison' | 'monitoring'>('forecast');
   const metadata = useForecast<Metadata>(api + '/metadata');
   const catalog = useForecast<{schema_version: 1; institutions: Institution[]}>(level === 'institution' ? api + '/institutions' : null);
   const code = institution || catalog.data?.institutions[0]?.code || '';
   const query = new URLSearchParams({series, scenario});
   if (level === 'institution') query.set('code', code);
+  const monitoringVisible = view === 'monitoring' && metadata.data?.local_monitoring;
+  const comparison = level === 'market' && view === 'comparison';
   const results = useForecast<Forecast>(
-    level === 'institution' && !code ? null : api + '/' + level + '?' + query,
+    monitoringVisible || (level === 'institution' && !code) ? null : api + '/' + level + '?' + query,
   );
 
   return <ForecastShell view="forecast-v3">
@@ -172,7 +175,7 @@ export function ForecastView() {
         <button className={level === 'market' ? 'selected' : ''} aria-pressed={level === 'market'}
           onClick={() => setLevel('market')}>Mercado</button>
         <button className={level === 'institution' ? 'selected' : ''} aria-pressed={level === 'institution'}
-          onClick={() => setLevel('institution')}>Por aseguradora</button>
+          onClick={() => {setLevel('institution'); if (view === 'comparison') setView('forecast');}}>Por aseguradora</button>
       </div>
     </section>
     <section className="panel forecast-controls" aria-label="Filtros del pronóstico">
@@ -201,11 +204,15 @@ export function ForecastView() {
       </details>}
       <p className="muted">En la evaluación se utiliza un rezago simulado. La disponibilidad histórica real sigue pendiente de verificación.</p>
     </section>
-    {level === 'market' && <div className="forecast-tabs segmented forecast-subnav" aria-label="Vista del mercado">
-      <button className={!comparison ? 'selected' : ''} aria-pressed={!comparison} onClick={() => setComparison(false)}>Pronóstico</button>
-      <button className={comparison ? 'selected' : ''} aria-pressed={comparison} onClick={() => setComparison(true)}>Comparación de métodos</button>
-    </div>}
-    {results.data ? (level === 'market' && comparison
+    <div className="forecast-tabs segmented forecast-subnav" aria-label="Vista del pronóstico">
+      <button className={!comparison && !monitoringVisible ? 'selected' : ''} aria-pressed={!comparison && !monitoringVisible} onClick={() => setView('forecast')}>Pronóstico</button>
+      {level === 'market' && <button className={comparison ? 'selected' : ''} aria-pressed={comparison} onClick={() => setView('comparison')}>Comparación de métodos</button>}
+      {metadata.data?.local_monitoring && <button className={monitoringVisible ? 'selected' : ''} aria-pressed={!!monitoringVisible}
+        onClick={() => setView('monitoring')}>Seguimiento de pronósticos</button>}
+    </div>
+    {monitoringVisible && (level === 'market' || code)
+      ? <MonitoringView series={series} scenario={scenario} code={level === 'market' ? 'MERCADO' : code}/>
+      : results.data ? (comparison
       ? <MethodComparison series={series} scenario={scenario} forecast={results.data}/>
       : <ForecastDetails key={level + code + series + scenario} data={results.data}/>)
       : <LoadStatus error={results.error ?? (level === 'institution' ? catalog.error : undefined)}

@@ -75,3 +75,9 @@
   .forecast-controls label { min-width: 145px; }
   .forecast-controls select { width: 100%; max-width: 100%; }
 }
+
+@media (max-width: 760px) {
+  .forecast-subnav { flex-wrap: wrap; }
+  .forecast-subnav button { padding: 9px; }
+}
+.forecast-table tbody th small { display: block; margin-top: 4px; color: var(--muted); }
