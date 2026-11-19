@@ -1,0 +1,56 @@
+{
+  "periodo_cobertura": [
+    "2018-01-31",
+    "2026-09-30"
+  ],
+  "escenario_ejecutivo": "reporting_cutoff",
+  "minima_historia_v3": 48,
+  "minimo_objetivos_por_horizonte_corto": 12,
+  "vintages": {
+    "sha256_oct03": "7b92116c301279b38fc2fa1c6d531e5a2d8000466f0a9bf716e1a51144e4e5c5",
+    "sha256_noviembre": "aff0f5a280c116ce3562fe08037eaceceade3ef171fd15bd61087e24c07cc791",
+    "cambios_globales": {
+      "NEW_REPORTING_PERIOD_RECORD": 204
+    },
+    "cambios_autos_previos_septiembre": [],
+    "filas_autos_nuevas_septiembre": 18
+  },
+  "insumos_sha256": {
+    "research/forecasting/reports/august-october-2026/manifest.json": "343fbe8be11bcd3d5bb0b6703be0cc6277f76876f116b7bc9aeb3e64d834e0c2",
+    "research/forecasting/v3/models/results/september-2026/manifest.json": "6d76801540a0894b65fa2c319f704b454a8de8549c709fcdb5427d8919565d11",
+    "research/forecasting/v3/data/provenance.json": "710c9c16256db77025696902317ef79a378fd5d9b859b1141c393d7d4f2a79fb",
+    "research/forecasting/reports/august-october-2026/validate_institutions.py": "61b007025e009091a946f01051c044e969edee603154b105fb88a3b664bc9b87",
+    "research/forecasting/reports/august-october-2026/consolidate.py": "d20340043558a00ec3ce0d3c50467b5b4270ae9665487faa0a7adfbc73d4c76c",
+    "research/forecasting/reports/august-october-2026/comparacion_pronostico_observado.csv": "5552ce81e37ef257c7cda47a8d1ade2e9472ad092677050c09569ddf077ad679",
+    "research/forecasting/reports/august-october-2026/resumen_ejecutivo_agosto_2026.csv": "3315aadb0531142b071c0a950538f6977f4658ac9eac8c43ede56f9773bb0791",
+    "research/forecasting/reports/august-october-2026/resumen_ejecutivo_septiembre_2026.csv": "3a4f5903aa5318088661bdb367ffa0389b2549574afb555fbb7cafce57d2de6f",
+    "research/forecasting/reports/august-october-2026/resumen_ejecutivo_octubre_2026.csv": "0d614763b35495fd362f1eb0ea3c386523fe5e98af5bf5025921b0451da40d2f"
+  },
+  "filas": {
+    "cobertura_institucional.csv": 12,
+    "cobertura_mensual_2018_2026.csv": 1260,
+    "metricas_historicas.csv": 1008,
+    "pares_historicos.csv": 4864,
+    "diagnostico_mensual.csv": 117,
+    "presupuesto_exploratorio.csv": 36,
+    "vintages_autos.csv": 18,
+    "resumen_ejecutivo_agosto_2026.csv": 13,
+    "resumen_ejecutivo_septiembre_2026.csv": 13,
+    "resumen_ejecutivo_octubre_2026.csv": 13
+  },
+  "entregables_sha256": {
+    "cobertura_institucional.csv": "2aa01212d198edc0465adf1d94d24417912d9c85bdf469af20d47f17df495362",
+    "cobertura_mensual_2018_2026.csv": "23e52683a368e95b892fc5963486f08b9a71e59ea08baca7f4b831d9b142ef19",
+    "metricas_historicas.csv": "fc4fe55bd7df4c4c994f30d322bcd816f391c63ccee929edd4253ab11cd7bdf9",
+    "pares_historicos.csv": "b7ace8a56b2d1f0b2f053d840d2b5a5a21a5f353117136e2e3741ac3bb5ad65e",
+    "diagnostico_mensual.csv": "edef8849eecaa06ea5ebd00b8e256f35f5b5dfe25c2612928b6ee4bdbd3489b7",
+    "presupuesto_exploratorio.csv": "cc92f3bc7f557293898b16e085dc0d88d8f146f006833dab33ca21b6dcdc66e0",
+    "vintages_autos.csv": "e114d52bdf339ae1e073b3744b8c478439b7b190d1d3ceb3daabd105b9b91eeb",
+    "resumen_ejecutivo_agosto_2026.csv": "398c74cb5cf6e54922bc9da05b0115267dcc1956351cd26b6e17630e18293289",
+    "resumen_ejecutivo_septiembre_2026.csv": "d02e2757a1b15ee40a6d8ca4cd8775451463032326dd4a179117165fd6cb217b",
+    "resumen_ejecutivo_octubre_2026.csv": "057ba6df52a4dddf5929ec4ea2f30802b34b3bf7351e2d60f65cf35cc3a201c9",
+    "reporte_fase_6.md": "1cce8dd752beebe33d4201d49d94a966c470e068dbde4998acb36ac6bc6fa2af",
+    "README.md": "fd9c2c58c50bf6d00c9f7621718f2e9b11a27feaa55e2962c078925d1c3bdb78",
+    "interpretacion.md": "0429a58c4ab970661f9ebaf085d483ca399ac069ab65226a78a390f95ec3896b"
+  }
+}

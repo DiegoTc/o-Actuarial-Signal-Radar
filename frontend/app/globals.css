@@ -87,3 +87,6 @@
 .executive-table td:last-child { white-space: normal; min-width: 135px; }
 .executive-table tbody th { min-width: 145px; }
 .executive-market { background: #edf5f5; }
+
+.executive-table details { white-space: normal; min-width: 130px; }
+.executive-table details p { max-width: 250px; margin: 6px 0; line-height: 1.45; }

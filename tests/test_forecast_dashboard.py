@@ -267,3 +267,24 @@ def test_executive_summary_rejects_invalid_month_and_is_local_only(serve):
     assert get(serve(), EXECUTIVE_ROUTE + "?month=2026-07")[0] == 400
     secret = "v"*64
     assert get(serve(token=secret), EXECUTIVE_ROUTE + "?month=2026-08", secret)[0] == 404
+
+
+def test_executive_history_uses_matched_horizons_and_reports_absent_coverage(serve):
+    base = serve()
+    query = "&moneda=Combinado&escenario=reporting_cutoff&periodo=HISTORICO_PRE_AGOSTO"
+    status, data = get(base, EXECUTIVE_ROUTE + "?code=0604" + query)
+    assert status == 200
+    assert [r["horizonte"] for r in data["rows"]] == list(map(str, range(1, 8)))
+    assert data["rows"][0]["pares"] == "16"
+    assert data["rows"][0]["mejora_mae"] == "1341317.71"
+    status, data = get(base, EXECUTIVE_ROUTE + "?code=0601" + query)
+    assert status == 200
+    assert all(r["pares"] == "0" and r["mae_modelo"] == "" for r in data["rows"])
+    assert get(base, EXECUTIVE_ROUTE + "?code=1234" + query)[0] == 400
+    assert get(base, EXECUTIVE_ROUTE + "?code=0604" + query + "&code=0613")[0] == 400
+    status, data = get(base, EXECUTIVE_ROUTE + "?month=2026-08")
+    assert status == 200
+    rows = {r["codigo"]: r for r in data["rows"]}
+    assert rows["0606"]["cobertura_validada"] == "PARTIAL_COVERAGE"
+    assert "28 meses" in rows["0606"]["justificacion_cobertura"]
+    assert rows["0616"]["cobertura_validada"] == "HISTORICAL_INACTIVE"
