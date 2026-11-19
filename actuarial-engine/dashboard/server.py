@@ -10,6 +10,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, parse_qs
 from dashboard.data import Artifacts
 from dashboard.forecast import Forecast, ForecastArtifactError, ForecastInstitutionNotFound, ForecastQueryError, ROUTES
+from dashboard.forecast_executive import ROUTE as EXECUTIVE_ROUTE, executive_summary
 from dashboard.forecast_monitoring import ForecastMonitoring, MONITOR_ROUTE
 from dashboard.forecast_uncertainty import ForecastUncertainty, ROUTE as UNCERTAINTY_ROUTE
 from dashboard.investigations import Investigations
@@ -49,7 +50,7 @@ def create_handler(artifacts=None, jobs=None, config=None, forecast=None, monito
                 if re.fullmatch(r'/(health|api/(summary|signals|cases|investigations)(/(market|institution_[0-9]{4})_(claims|premiums|ratio)_[0-9]{4}_[0-9]{2})?)',url.path):self.safe_route=url.path
                 if parts==['health'] and not post:return self.respond(200,{'status':'ok'})
                 if not authenticated(self.headers,config):return self.respond(401,{'error':'UNAUTHORIZED'})
-                local_forecast_routes={MONITOR_ROUTE,UNCERTAINTY_ROUTE}
+                local_forecast_routes={MONITOR_ROUTE,UNCERTAINTY_ROUTE,EXECUTIVE_ROUTE}
                 if url.path in ROUTES or url.path in local_forecast_routes:
                     self.safe_route=url.path
                     if url.path in local_forecast_routes and config['production']:
@@ -61,11 +62,15 @@ def create_handler(artifacts=None, jobs=None, config=None, forecast=None, monito
                             result=monitoring.get(filters)
                         elif url.path==UNCERTAINTY_ROUTE:
                             result=uncertainty.get(filters)
+                        elif url.path==EXECUTIVE_ROUTE:
+                            result=executive_summary(filters)
                         else:
                             result=forecast.get(url.path,filters)
                             if url.path=='/api/forecast/v3/metadata':
                                 result['local_monitoring']=not config['production']
-                                if not config['production']:result['local_uncertainty']=True
+                                if not config['production']:
+                                    result['local_uncertainty']=True
+                                    result['local_executive']=True
                         return self.respond(200,result)
                     except ForecastQueryError:return self.respond(400,{'error':'INVALID_FORECAST_QUERY'})
                     except ForecastInstitutionNotFound:return self.respond(404,{'error':'FORECAST_INSTITUTION_NOT_FOUND'})

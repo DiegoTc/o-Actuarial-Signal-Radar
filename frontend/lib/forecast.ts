@@ -38,7 +38,7 @@ export type Metrics = {n: number; origins: number; unique_targets: number; first
   mae: number | null; rmse: number | null; wape_pct: number | null; interval_n_80: number; interval_n_95: number;
   coverage_80: number | null; coverage_95: number | null};
 export type Metadata = {schema_version: 1; execution: string; observation_cutoff: string; targets: string[];
-  local_monitoring?: boolean; local_uncertainty?: boolean; snapshot: {snapshot_id: string; sha256: string; download_timestamp: string}; validation_status: string};
+  local_monitoring?: boolean; local_uncertainty?: boolean; local_executive?: boolean; snapshot: {snapshot_id: string; sha256: string; download_timestamp: string}; validation_status: string};
 export type Forecast = {schema_version: 1; series: Series; unit: Unit; scenario: Scenario; name: string; code: string;
   cutoff: string; last_observed: string | null; execution: string; training_cutoff: string; training_start: string | null;
   training_n: number | null; training_gaps: number | null; eligible: boolean; model: string | null;

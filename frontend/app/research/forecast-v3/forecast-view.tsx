@@ -172,7 +172,12 @@ export function ForecastView() {
       <div className="section-top"><div>
         <h1>Forecast V3 — Siniestros</h1>
         <p>Importes mensuales de siniestros de vehículos automotores · Honduras</p>
-      </div><Link className="forecast-link" href="/research/forecast">Forecast original V1/V2 ↗</Link></div>
+      </div><div className="forecast-report-links">
+        {metadata.data?.local_executive && <Link className="forecast-link" href="/research/forecast-v3/resumen-ejecutivo">
+          Resumen ejecutivo ago–oct 2026 ↗
+        </Link>}
+        <Link className="forecast-link" href="/research/forecast">Forecast original V1/V2 ↗</Link>
+      </div></div>
       <div className="forecast-tabs segmented" aria-label="Nivel de análisis">
         <button className={level === 'market' ? 'selected' : ''} aria-pressed={level === 'market'}
           onClick={() => setLevel('market')}>Mercado</button>

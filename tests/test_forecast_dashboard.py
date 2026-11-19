@@ -10,6 +10,7 @@ import pytest
 
 from dashboard.deployment import settings
 from dashboard.forecast import Forecast, ForecastArtifactError, ROOT, V3, csv_rows, deployment_files, sha, verify_bundle
+from dashboard.forecast_executive import ROUTE as EXECUTIVE_ROUTE
 from dashboard.forecast_uncertainty import FOLDER, MANIFEST_SHA, ROUTE, TABLES, ForecastUncertainty
 from dashboard.server import create_handler
 
@@ -233,3 +234,36 @@ def test_uncertainty_release_includes_verified_frozen_sources_and_figures():
     for name, digest in release["implementation_sha256"].items():
         assert sha((directory.parents[1] / name).read_bytes()) == digest
     assert len(list((directory / "figures").glob("*.png"))) == 7
+
+
+@pytest.mark.parametrize("month,point,actual,timing", [
+    ("2026-08", "170499867.90", "165464449.96", "RETROSPECTIVE_BACKTEST"),
+    ("2026-09", "174573557.45", "168727984.59", "RETROSPECTIVE_BACKTEST"),
+    ("2026-10", "173778055.27", "", "V3_ORIGINAL_POSCIERRE"),
+])
+def test_executive_summary_keeps_backtests_in_main_table_and_market_direct(serve, month, point, actual, timing):
+    status, data = get(serve(), EXECUTIVE_ROUTE + "?month=" + month)
+    assert status == 200
+    rows = {row["codigo"]: row for row in data["rows"]}
+    assert len(rows) == 13
+    market = rows["MERCADO"]
+    assert market["combinado_pronostico"] == market["combinado_directo"] == point
+    assert market["combinado_pronostico"] != market["suma_componentes"]
+    assert market["combinado_observado"] == actual
+    assert market["combinado_categoria_temporal"] == timing
+    assert sum(bool(row["nacional_pronostico"]) for row in rows.values()) == 12
+    assert sum(bool(row["extranjera_pronostico"]) for row in rows.values()) == 6
+    assert sum(bool(row["combinado_pronostico"]) for row in rows.values()) == 6
+    assert rows["0604"]["combinado_categoria_temporal"] == timing
+    assert rows["0606"]["cobertura_total"] == "PARCIAL"
+    assert rows["0606"]["combinado_pronostico"] == ""
+    assert rows["0616"]["estado_institucion"] == "HISTORICA"
+    if month == "2026-10":
+        assert all(row["combinado_estado_observado"] == "PENDIENTE" for row in rows.values())
+        assert all(not row["combinado_error_porcentual"] for row in rows.values())
+
+
+def test_executive_summary_rejects_invalid_month_and_is_local_only(serve):
+    assert get(serve(), EXECUTIVE_ROUTE + "?month=2026-07")[0] == 400
+    secret = "v"*64
+    assert get(serve(token=secret), EXECUTIVE_ROUTE + "?month=2026-08", secret)[0] == 404

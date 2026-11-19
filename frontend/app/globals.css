@@ -81,3 +81,9 @@
   .forecast-subnav button { padding: 9px; }
 }
 .forecast-table tbody th small { display: block; margin-top: 4px; color: var(--muted); }
+
+.forecast-report-links { display: grid; justify-items: end; }
+.executive-table td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.executive-table td:last-child { white-space: normal; min-width: 135px; }
+.executive-table tbody th { min-width: 145px; }
+.executive-market { background: #edf5f5; }
