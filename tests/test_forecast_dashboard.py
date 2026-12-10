@@ -11,6 +11,7 @@ import pytest
 from dashboard.deployment import settings
 from dashboard.forecast import Forecast, ForecastArtifactError, ROOT, V3, csv_rows, deployment_files, sha, verify_bundle
 from dashboard.forecast_executive import ROUTE as EXECUTIVE_ROUTE
+from dashboard.forecast_monitoring import ForecastMonitoring
 from dashboard.forecast_uncertainty import FOLDER, MANIFEST_SHA, ROUTE, TABLES, ForecastUncertainty
 from dashboard.server import create_handler
 
@@ -21,12 +22,13 @@ class ExistingArtifacts:
 
 
 @pytest.fixture
-def serve():
+def serve(tmp_path):
     servers = []
 
     def start(root=ROOT, token=None):
         config = settings({"DASHBOARD_ENV": "production", "DASHBOARD_BACKEND_TOKEN": token}) if token else settings({})
-        handler = create_handler(ExistingArtifacts(), object(), config, Forecast(root), uncertainty=ForecastUncertainty(root))
+        handler = create_handler(ExistingArtifacts(), object(), config, Forecast(root),
+                                 monitoring=ForecastMonitoring(tmp_path), uncertainty=ForecastUncertainty(root))
         server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
         servers.append(server)
         threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -250,6 +252,7 @@ def test_executive_summary_keeps_backtests_in_main_table_and_market_direct(serve
     assert market["combinado_pronostico"] == market["combinado_directo"] == point
     assert market["combinado_pronostico"] != market["suma_componentes"]
     assert market["combinado_observado"] == actual
+    assert data["published"] is (month != "2026-10")
     assert market["combinado_categoria_temporal"] == timing
     assert sum(bool(row["nacional_pronostico"]) for row in rows.values()) == 12
     assert sum(bool(row["extranjera_pronostico"]) for row in rows.values()) == 6

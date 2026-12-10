@@ -14,6 +14,24 @@ class ForecastMonitoring:
     def __init__(self, root=ROOT):
         self.store = Path(root) / ".local/forecast-v3-monitoring"
 
+    def read_state(self):
+        try:
+            return json.loads((self.store / "state.json").read_bytes())
+        except FileNotFoundError:
+            return None
+
+    def read_evaluation(self, selected):
+        if not re.fullmatch(r"(?:baseline-september-2026|cnbs-[A-Za-z0-9-]+)", selected["id"]):
+            raise ForecastArtifactError("Invalid stored evaluation ID")
+        version = json.loads(checked(self.store / "versions" / (selected["id"] + ".json"), selected["sha256"]))
+        if version["snapshot"]["sha256"] != selected["snapshot_sha256"]:
+            raise ForecastArtifactError("Monitoring version does not match snapshot")
+        return version
+
+    def latest_evaluation(self):
+        state = self.read_state()
+        return self.read_evaluation(state["versions"][-1]) if state is not None else None
+
     def get(self, query):
         params = options(query, ("code", "series", "scenario", "version"))
         series, scenario, code = (params.get(key, default) for key, default in (
@@ -21,20 +39,14 @@ class ForecastMonitoring:
         ))
         if series not in VALUES or scenario not in SCENARIOS or not re.fullmatch(r"MERCADO|\d{4}", code):
             raise ForecastQueryError("Invalid monitoring filters")
-        state_path = self.store / "state.json"
-        try:
-            state = json.loads(state_path.read_bytes())
-        except FileNotFoundError:
+        state = self.read_state()
+        if state is None:
             return {"schema_version": 1, "status": "NOT_INITIALIZED"}
         versions = state["versions"]
         selected = next((r for r in versions if r["id"] == params.get("version", versions[-1]["id"])), None)
         if selected is None:
             raise ForecastQueryError("Unknown monitoring version")
-        if not re.fullmatch(r"(?:baseline-september-2026|cnbs-[A-Za-z0-9-]+)", selected["id"]):
-            raise ForecastArtifactError("Invalid stored evaluation ID")
-        version = json.loads(checked(self.store / "versions" / (selected["id"] + ".json"), selected["sha256"]))
-        if version["snapshot"]["sha256"] != selected["snapshot_sha256"]:
-            raise ForecastArtifactError("Monitoring version does not match snapshot")
+        version = self.read_evaluation(selected)
         matching = [r for r in version["rows"] if (r["series"], r["scenario"]) == (series, scenario)]
         rows = [r for r in matching if r["code"] == code]
         if not rows:

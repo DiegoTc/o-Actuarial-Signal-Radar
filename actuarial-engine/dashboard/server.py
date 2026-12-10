@@ -63,7 +63,7 @@ def create_handler(artifacts=None, jobs=None, config=None, forecast=None, monito
                         elif url.path==UNCERTAINTY_ROUTE:
                             result=uncertainty.get(filters)
                         elif url.path==EXECUTIVE_ROUTE:
-                            result=executive_summary(filters)
+                            result=executive_summary(filters, monitoring)
                         else:
                             result=forecast.get(url.path,filters)
                             if url.path=='/api/forecast/v3/metadata':

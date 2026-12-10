@@ -12,6 +12,7 @@ import pytest
 
 from dashboard.deployment import settings
 from dashboard.forecast import ROOT, V3, release
+from dashboard.forecast_executive import executive_summary
 from dashboard.forecast_monitoring import ForecastMonitoring
 from dashboard.server import create_handler
 from test_forecast_dashboard import get
@@ -106,6 +107,17 @@ def test_new_period_and_revisions_keep_prior_evaluations(series, tmp_path):
     market = rows_of(store, "cnbs-new")["rows"][0]
     assert market["status"] == "NONCOMPARABLE_COHORT"
     assert market["observed"] == 4 and market["absolute_error"] is None
+
+    summary = executive_summary({"month": ["2026-10"]}, ForecastMonitoring(tmp_path))
+    executive = {row["codigo"]: row for row in summary["rows"]}
+    assert summary["published"]
+    assert executive["0601"]["nacional_observado"] == "3.00"
+    assert executive["0601"]["nacional_diferencia_absoluta"] == "21974795.05"
+    assert executive["0613"]["combinado_observado"] == "0.00"
+    assert executive["0613"]["combinado_error_porcentual"] == ""
+    assert executive["MERCADO"]["nacional_observado"] == "4.00"
+    assert executive["MERCADO"]["nacional_diferencia_absoluta"] == ""
+    assert executive["MERCADO"]["combinado_pronostico"] == "173778055.27"
 
     revised_rows = [(d, c, m, "18" if (d,c,m) == ("2026-09-30","0601","1") else a) for d,c,m,a in new_rows]
     revised, _ = write_capture(tmp_path, "cnbs-revised", "2026-11-18T04:30:00+00:00", revised_rows)

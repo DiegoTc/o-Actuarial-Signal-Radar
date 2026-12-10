@@ -16,6 +16,7 @@ const series = {combinado: 'Combinado provisional', nacional: 'Nacional', extran
 type Series = keyof typeof series;
 type Row = Record<string, string>;
 type Summary = {schema_version: 1; rows: Row[]};
+type MonthlySummary = Summary & {published: boolean};
 const api = '/api/forecast/v3/executive';
 const historySeries = {combinado: 'Combinado', nacional: 'Nacional', extranjera: 'Extranjera'};
 
@@ -30,7 +31,7 @@ const coverage: Record<string, string> = {
   MERCADO_REPORTADO_CNBS: 'Mercado reportado',
   COMPLETE_BOTH_CURRENCIES: 'Total completo',
   NATIONAL_ONLY_CONFIRMED: 'Nacional confirmado',
-  PARTIAL_COVERAGE: 'Total parcial',
+  PARTIAL_COVERAGE: 'PARCIAL',
   INSUFFICIENT_HISTORY: 'Historia insuficiente',
   HISTORICAL_INACTIVE: 'Histórica · sin pronóstico',
 };
@@ -47,19 +48,18 @@ function money(row: Row, field: string, inMillions: boolean, missing = '—') {
 }
 
 export function ExecutiveView() {
-  const [month, setMonth] = useState<Month>('2026-08');
-  const [currency, setCurrency] = useState<Series>('combinado');
+  const [month, setMonth] = useState<Month>('2026-10');
   const [inMillions, setInMillions] = useState(false);
-  const report = useForecast<Summary>(api + '?month=' + month);
+  const report = useForecast<MonthlySummary>(api + '?month=' + month);
   const market = report.data?.rows[0];
-  const pending = month === '2026-10';
-  const combined = currency === 'combinado';
+  const pending = report.data?.published === false;
+  const institutions = report.data?.rows.slice(1);
 
   return <ForecastShell view="forecast-v3">
     <section className="hero forecast-hero">
       <div className="section-top">
         <div>
-          <h1>Pronóstico mensual por aseguradora</h1>
+          <h1>Resumen ejecutivo de siniestros</h1>
           <p>Siniestros de Vehículos Automotores · Honduras · Agosto a octubre de 2026</p>
         </div>
         <Link className="forecast-link" href="/research/forecast-v3">Volver a Forecast V3</Link>
@@ -72,11 +72,6 @@ export function ExecutiveView() {
             {Object.entries(months).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
           </select>
         </label>
-        <label><span id="executive-series">Serie para comparar</span>
-          <select aria-labelledby="executive-series" value={currency} onChange={e => setCurrency(e.target.value as Series)}>
-            {Object.entries(series).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
-          </select>
-        </label>
         <label><span id="executive-scale">Escala de importes</span>
           <select aria-labelledby="executive-scale" value={inMillions ? 'millones' : 'centavos'} onChange={e => setInMillions(e.target.value === 'millones')}>
             <option value="centavos">A centavos</option>
@@ -85,87 +80,92 @@ export function ExecutiveView() {
         </label>
       </div>
     </section>
-    {market && report.data ? <section className="panel">
-      <h2>{months[month]}</h2>
-      <p><strong>{market.combinado_categoria_temporal}</strong> · {pending
-        ? 'V3 congelado el 18 de noviembre, con datos hasta septiembre. Octubre sigue pendiente en el snapshot retenido.'
-        : 'Backtest V3 con origen simulado en julio, calculado después del mes evaluado.'}</p>
-      <dl className="facts forecast-facts">
-        <div><dt>Mercado combinado directo</dt><dd>{money(market, 'combinado_directo', inMillions)}</dd></div>
-        <div><dt>Mercado combinado observado</dt><dd>{money(market, 'combinado_observado', inMillions, 'Pendiente')}</dd></div>
-        <div><dt>Desvío absoluto del mercado combinado</dt><dd>{money(market, 'combinado_diferencia_absoluta', inMillions, 'Pendiente')}</dd></div>
-      </dl>
-      <p className="muted">
-        La suma de las {market.instituciones_con_total_disponible} aseguradoras con total disponible es{' '}
-        <strong>{money(market, 'suma_instituciones_con_total', inMillions)}</strong>. La diferencia entre el mercado directo y esa suma es{' '}
-        <strong>{money(market, 'mercado_directo_menos_suma_instituciones', inMillions)}</strong>.
-        El agregado directo se estima de forma independiente. Su corte de referencia tiene{' '}
-        {market.instituciones_reportadas_nacional} contribuyentes en Nacional y{' '}
-        {market.instituciones_reportadas_extranjera} en Extranjera.
-      </p>
-      <p className="muted">
-        {inMillions ? 'Millones de cada unidad.' : 'Importes a centavos.'} Nacional en HNL, Extranjera en la unidad publicada por CNBS y
-        Combinado en <strong>PROVISIONAL_HNL_EQUIVALENT</strong>, sin conversión cambiaria.
-      </p>
-      <div className="table-scroll" role="region" tabIndex={0} aria-label={series[currency] + ' · ' + months[month]}>
-        <table className="forecast-table executive-table">
-          <thead><tr>
-            <th scope="col">Aseguradora</th>
-            <th scope="col">{combined ? 'Total recomendado' : 'Pronóstico'}</th>
-            <th scope="col">Observado</th>
-            <th scope="col">Desvío absoluto</th>
-            <th scope="col">Error %</th>
-            <th scope="col">Cobertura</th>
-            {combined && combinedFields.map(([key, label]) => <th scope="col" key={key}>{label}</th>)}
-            <th scope="col">Modelo seleccionado</th>
-            <th scope="col">Tipo de pronóstico</th>
-          </tr></thead>
-          <tbody>{report.data.rows.map(row => {
-            const observedStatus = row[currency + '_estado_observado'];
-            const absent = pending ? 'Pendiente' : '—';
-            const percentage = row[currency + '_error_porcentual'];
-            const model = row[currency + '_modelo'];
-            const partialModel = combined && !model && (row.nacional_modelo || row.extranjera_modelo);
-            const displayedModel = model || partialModel;
-            const modelSeries = partialModel ? (row.nacional_modelo ? 'nacional' : 'extranjera') : currency;
-            return <tr key={row.codigo} className={row.codigo === 'MERCADO' ? 'executive-market' : undefined}>
-              <th scope="row">{row.codigo}<small>{row.aseguradora}</small></th>
-              <td>
-                <strong>{money(row, currency + '_pronostico', inMillions)}</strong>
-                {combined && row.cobertura_validada === 'PARTIAL_COVERAGE' && <small>
-                  {row.nacional_pronostico !== '' ? 'Nacional ' + money(row, 'nacional_pronostico', inMillions)
-                    : 'Extranjera ' + money(row, 'extranjera_pronostico', inMillions)}
-                </small>}
-              </td>
-              <td>{money(row, currency + '_observado', inMillions, absent)}</td>
-              <td>{money(row, currency + '_diferencia_absoluta', inMillions, absent)}</td>
-              <td>{percentage === '' ? absent : cents.format(Number(percentage)) + ' %'}</td>
-              <td>
-                <details>
-                  <summary>{coverage[row.cobertura_validada]}</summary>
-                  <p>{row.justificacion_cobertura}</p>
-                </details>
-                {observedStatus === 'SIN_OBSERVACION' && <small>Sin observado{combined ? ' combinado' : ''}</small>}
-              </td>
-              {combined && combinedFields.map(([key]) => <td key={key}>{money(row, key, inMillions)}</td>)}
-              <td>{displayedModel ? modelNames[displayedModel] ?? displayedModel : '—'}
-                {partialModel && <small>{row.nacional_modelo ? 'Nacional' : 'Extranjera'}</small>}
-              </td>
-              <td>{forecastTiming[row[modelSeries + '_categoria_temporal']]}</td>
-            </tr>;
-          })}</tbody>
-        </table>
-      </div>
-      <p className="muted">«—» indica dato ausente. El error % divide el desvío absoluto entre el valor absoluto observado.</p>
-    </section> : <LoadStatus error={report.error} reload={report.reload}/>}
-    <HistoricalPerformance institutions={report.data?.rows.slice(1)} currency={currency} inMillions={inMillions}/>
+    {market && institutions ? <>
+      <section className="panel">
+        <h2>{months[month]}</h2>
+        <p><strong>{forecastTiming[market.combinado_categoria_temporal]}</strong> · {month === '2026-10'
+          ? pending ? 'Observaciones pendientes en el registro local de la CNBS.'
+            : 'Observaciones oficiales incorporadas desde el registro local de la CNBS.'
+          : 'Backtest V3 con origen simulado en julio, calculado después del mes evaluado.'}</p>
+        <p className="muted">Nacional en HNL. Combinado en HNL equivalente provisional, sin conversión cambiaria adicional.
+          El error % divide el desvío absoluto entre el valor absoluto observado. «—» indica un dato o comparación no disponible.</p>
+      </section>
+      <MonthlyTable title="Mercado solo Nacional" currency="nacional" rows={[market]} marketOnly
+        inMillions={inMillions} pending={pending}/>
+      <MonthlyTable title="Aseguradoras solo Nacional" currency="nacional" rows={institutions}
+        inMillions={inMillions} pending={pending}/>
+      <MonthlyTable title="Mercado Nacional + Extranjera" currency="combinado" rows={[market]} marketOnly
+        inMillions={inMillions} pending={pending}/>
+      <MonthlyTable title="Aseguradoras Nacional + Extranjera" currency="combinado" rows={institutions}
+        inMillions={inMillions} pending={pending}/>
+    </> : <LoadStatus error={report.error} reload={report.reload}/>}
+    <HistoricalPerformance institutions={institutions} inMillions={inMillions}/>
   </ForecastShell>;
 }
 
-
-function HistoricalPerformance({institutions, currency, inMillions}: {
-  institutions?: Row[]; currency: Series; inMillions: boolean;
+function MonthlyTable({title, currency, rows, marketOnly, inMillions, pending}: {
+  title: string; currency: 'nacional' | 'combinado'; rows: Row[]; marketOnly?: boolean;
+  inMillions: boolean; pending: boolean;
 }) {
+  const combined = currency === 'combinado';
+  const absent = pending ? 'Pendiente' : '—';
+  const showComponents = combined && !marketOnly;
+  const market = rows[0];
+  return <section className="panel">
+    <h2>{title}</h2>
+    <div className="table-scroll" role="region" tabIndex={0} aria-label={title}>
+      <table className="forecast-table executive-table">
+        <thead><tr>
+          <th scope="col">{marketOnly ? 'Mercado' : 'Aseguradora'}</th>
+          <th scope="col">Pronóstico</th>
+          <th scope="col">Observado CNBS</th>
+          <th scope="col">Desvío absoluto</th>
+          <th scope="col">Error %</th>
+          {!marketOnly && <th scope="col">Cobertura</th>}
+          {showComponents && combinedFields.map(([key, label]) => <th scope="col" key={key}>{label}</th>)}
+          <th scope="col">Modelo seleccionado</th>
+          <th scope="col">Tipo de pronóstico</th>
+        </tr></thead>
+        <tbody>{rows.map(row => {
+          const error = row[currency + '_error_porcentual'];
+          const model = row[currency + '_modelo'];
+          const partial = row.cobertura_validada === 'PARTIAL_COVERAGE';
+          return <tr key={row.codigo} className={marketOnly ? 'executive-market' : undefined}>
+            <th scope="row">{marketOnly ? row.aseguradora : <>{row.codigo}<small>{row.aseguradora}</small></>}</th>
+            <td><strong>{money(row, currency + '_pronostico', inMillions)}</strong></td>
+            <td>{money(row, currency + '_observado', inMillions, absent)}</td>
+            <td>{money(row, currency + '_diferencia_absoluta', inMillions, absent)}</td>
+            <td>{error ? cents.format(Number(error)) + ' %' : absent}
+              {!combined && partial && error && <small>Error solo Nacional</small>}
+            </td>
+            {!marketOnly && <td>
+              <details>
+                <summary>{coverage[row.cobertura_validada]}</summary>
+                <p>{row.justificacion_cobertura}</p>
+              </details>
+              {combined && partial && <small>Pronóstico combinado incompleto</small>}
+            </td>}
+            {showComponents && combinedFields.map(([key]) => <td key={key}>{money(row, key, inMillions)}</td>)}
+            <td>{model ? modelNames[model] ?? model : '—'}</td>
+            <td>{forecastTiming[row[currency + '_categoria_temporal']]}</td>
+          </tr>;
+        })}</tbody>
+      </table>
+    </div>
+    {marketOnly && combined && <p className="muted">
+      El pronóstico directo de mercado se estima de forma independiente. La suma de las {market.instituciones_con_total_disponible}{' '}
+      aseguradoras con total disponible es <strong>{money(market, 'suma_instituciones_con_total', inMillions)}</strong>.
+      La diferencia es <strong>{money(market, 'mercado_directo_menos_suma_instituciones', inMillions)}</strong>.
+      El corte de referencia tiene {market.instituciones_reportadas_nacional} contribuyentes en Nacional y{' '}
+      {market.instituciones_reportadas_extranjera} en Extranjera.
+    </p>}
+  </section>;
+}
+
+function HistoricalPerformance({institutions, inMillions}: {
+  institutions?: Row[]; inMillions: boolean;
+}) {
+  const [currency, setCurrency] = useState<Series>('combinado');
   const [code, setCode] = useState('0604');
   const [scenario, setScenario] = useState('reporting_cutoff');
   const [period, setPeriod] = useState('HISTORICO_PRE_AGOSTO');
@@ -183,6 +183,11 @@ function HistoricalPerformance({institutions, currency, inMillions}: {
       <label><span id="executive-history-code">Aseguradora</span>
         <select aria-labelledby="executive-history-code" value={code} onChange={e => setCode(e.target.value)}>
           {institutions.map(r => <option key={r.codigo} value={r.codigo}>{r.codigo} · {r.aseguradora}</option>)}
+        </select>
+      </label>
+      <label><span id="executive-history-series">Serie histórica</span>
+        <select aria-labelledby="executive-history-series" value={currency} onChange={e => setCurrency(e.target.value as Series)}>
+          {Object.entries(series).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
         </select>
       </label>
       <label><span id="executive-history-scenario">Escenario histórico</span>

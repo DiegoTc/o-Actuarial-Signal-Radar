@@ -1,6 +1,7 @@
-"""Read the saved monthly executive summaries for the local dashboard."""
+"""Serve the saved executive summaries with current V3 monitoring results."""
 import csv
 import re
+from decimal import Decimal, ROUND_HALF_UP
 
 from dashboard.forecast import ForecastArtifactError, ForecastQueryError
 from investigation.models import ROOT
@@ -30,7 +31,29 @@ def historical_performance(filters):
     return {"schema_version": 1, "rows": rows}
 
 
-def executive_summary(filters):
+def apply_observed_results(rows, date, evaluation):
+    if evaluation is None or date not in evaluation["official_dates"]:
+        return False
+    scenario = rows[0]["escenario"]
+    outcomes = {(outcome["code"], outcome["series"].lower()): outcome for outcome in evaluation["rows"]
+                if outcome["date"] == date and outcome["scenario"] == scenario}
+    for row in rows:
+        for series in ("nacional", "extranjera", "combinado"):
+            outcome = outcomes[row["codigo"], series]
+            for field, key in (("observado", "observed"), ("diferencia", "signed_error"),
+                               ("diferencia_absoluta", "absolute_error")):
+                value = outcome[key]
+                cents = Decimal(str(value)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP) if value is not None else None
+                row[f"{series}_{field}"] = format(cents, "f") if cents is not None else ""
+                row[f"{series}_{field}_millones"] = format(cents / 1_000_000, "f") if cents is not None else ""
+            percentage = outcome["error_pct"]
+            row[f"{series}_error_porcentual"] = f"{percentage:.6f}" if percentage is not None else ""
+            row[f"{series}_estado_observado"] = "OBSERVADO" if outcome["observed"] is not None else "SIN_OBSERVACION"
+            row[f"{series}_calidad_observada_cnbs"] = ";".join(outcome["quality_flags"])
+    return True
+
+
+def executive_summary(filters, monitoring):
     if "code" in filters:
         return historical_performance(filters)
     month = filters.get("month", [])
@@ -42,4 +65,8 @@ def executive_summary(filters):
     if (len(rows) != 13 or rows[0]["codigo"] != "MERCADO" or len({row["codigo"] for row in rows}) != 13
             or any(row["mes_objetivo"][:7] != month[0] for row in rows)):
         raise ForecastArtifactError("Resumen mensual incompleto")
-    return {"schema_version": 1, "rows": rows}
+    # August and September use the archived retrospective backtest. October uses frozen V3.
+    published = month[0] != "2026-10" or apply_observed_results(
+        rows, rows[0]["mes_objetivo"], monitoring.latest_evaluation()
+    )
+    return {"schema_version": 1, "rows": rows, "published": published}
