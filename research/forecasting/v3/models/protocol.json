@@ -1,0 +1,39 @@
+{
+  "id": "claims-v3-models-september-2026",
+  "base_commit": "b6cb24e",
+  "observation_cutoff": "2026-09-30",
+  "first_decision_origin": "2021-12-31",
+  "horizon": 7,
+  "minimum_history": 48,
+  "minimum_selection_origins": 5,
+  "minimum_interval_origins": 6,
+  "minimum_interval_origins_for_larger_sample": 30,
+  "min_wape_denominator": 0.01,
+  "parsimony_tolerance": 0.01,
+  "phases_by_target": {
+    "development": ["2022-01-31", "2023-03-31"],
+    "calibration": ["2023-07-31", "2024-06-30"],
+    "confirmation": ["2024-10-31", "2024-12-31"],
+    "evaluation": ["2025-04-30", "2026-09-30"]
+  },
+  "model_specifications_source": "research/forecasting/config.json",
+  "market_maturity_rule": "all observed codes must have eligible values; missing prior reporters block actuals unless their exit is separately established as of the origin",
+  "market_estimand": "CNBS published eligible reporting panel by class; legal reporting roster unresolved",
+  "foreign_unit": "CNBS_PUBLISHED_UNIT_UNVERIFIED",
+  "combined_unit": "PROVISIONAL_HNL_EQUIVALENT",
+  "market_direct_gaps": "missing months retained; SARIMA state-space or date-aware seasonal naive and additive trend; HW requires a contiguous terminal window",
+  "institution_gaps": "48 consecutive eligible months ending at the information-set cutoff",
+  "hierarchy": {
+    "top_down": "ratio of 12-month signed sums over common strictly eligible months for the origin roster, with at least six such months and nonzero market sum",
+    "bottom_up": "all origin roster members must have selected independent target forecasts",
+    "reconciled": "equal-weight average of the coherent top-down and bottom-up vectors, prespecified",
+    "comparison": "same origin, horizon, target and cohort across the compared methods; unchanged coverage at the target",
+    "sensitivity": "leave one predictable member out at a time in the September reporting-cutoff scenario; incomplete sums labelled as partial"
+  },
+  "intervals": {
+    "method": "nominal equal-tailed empirical quantiles of actual-minus-forecast errors conditional on decision horizon",
+    "calibration": "separate target sample, target realized and historically eligible at the decision; same method, scenario, series and horizon",
+    "dependence": "aggregate errors calculated from the coherent same-origin vector before estimating quantiles",
+    "status": "exploratory empirical intervals; overlapping origins and limited calibration sample"
+  }
+}

@@ -1,0 +1,3 @@
+Two independent full model fits: all 20 result CSVs identical except real execution timestamp
+Independent sum against published institutional rows: 1906 coherent market forecasts, maximum error 2.98023223877e-08
+Local reporting links verified: 42

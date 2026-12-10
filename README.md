@@ -6,6 +6,12 @@
 
 An insurance early-warning research system for **AMD Developer Hackathon: ACT III**. It uses official CNBS Honduras data to detect unusual deviations from expected motor-insurance behavior, then organizes an evidence-aware investigation for an actuary. It does not establish causes or predict disasters.
 
+## Local Forecast V3
+
+The research dashboard compares saved automobile claims forecasts against CNBS observations.
+Use the [local runbook](docs/RUNBOOK.md) to start Forecast V3, update the CNBS register and verify the four executive tables.
+See the [actuarial scope](docs/PROJECT_OVERVIEW.md) and [session handoff](SESSION_HANDOFF.md) for the current research worktree and verified status.
+
 ## The problem
 
 Emerging changes can become obvious in aggregate insurance reports only once they are large. The project asks which monthly changes deserve earlier attention relative to an interpretable historical reference. This is retrospective signal exploration, not demonstrated prospective warning performance.

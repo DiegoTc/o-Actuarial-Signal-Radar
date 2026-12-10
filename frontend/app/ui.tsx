@@ -10,6 +10,7 @@ import { HumanMethodology, ResponsibilityFlow, DataAndModelExplainer, CaseLead }
 import { humanCopy, humanSignalLevel, humanImpact } from '../lib/human-copy';
 import TimeExplorer from './time-explorer';
 import ScoringStatus from './scoring-status';
+import DashboardNav from './dashboard-nav';
 import {integrationLabel} from '../lib/integration';
 import {useNarrowChart} from '../lib/use-narrow-chart';
 import { timeLabels, scoringText, metricAliases } from '../lib/time-exploration';
@@ -79,7 +80,7 @@ export default function Dashboard() {
  const selected=signals.filter(r=>Object.entries(filters).every(([k,v])=>!v||(k==='start'?r.report_date>=v:k==='end'?r.report_date<=v:r[k]===v)));
  const change=(k:string,v:string)=>{setFilters(f=>({...f,[k]:v}));setPage(0);};
  const fields = (s:Signal)=>({[t.report]:s.report_date,[t.availability]:s.availability_date,[t.observed]:`${s.metric==='claims_to_premiums_ratio'?'':'L '}${format(s.observed_value,s.metric,language)}`,[t.expected]:`${s.metric==='claims_to_premiums_ratio'?'':'L '}${format(s.expected_value,s.metric,language)}`,[t.residual]:`${s.metric==='claims_to_premiums_ratio'?'':'L '}${format(s.residual,s.metric==='claims_to_premiums_ratio'?'ratio_delta':s.metric,language)}`,[t.robust]:s.residual_signal_score,[t.materiality]:s.materiality_level});
- return <div className="shell"><aside><Link className="brand" href="/"><span className="brand-mark">◉</span><span>ACTUARIAL<br/><b>SIGNAL RADAR</b></span></Link><span className="nav-label">WORKSPACE / HONDURAS</span><nav>{[['overview','/', '◫'],['timeline','/signals','≋'],['cases','/cases','◇']].map(([key,url,icon])=><Link key={key} className={(view==='overview'&&key==='overview')||(view==='signals'&&key==='timeline')||(view==='cases'&&key==='cases')?'active':''} href={url}><span>{icon}</span>{t[key as 'overview']}</Link>)}</nav><div className="sidebar-bottom"><span className="dot"/> CNBS HONDURAS<p>{t.saved}</p><div className="side-method">ROBUST Z / 12M<br/>TREND + SEASONALITY</div></div></aside>
+ return <div className="shell"><DashboardNav view={view} language={language}/>
  <main><header><div><span className="eyebrow">INSURANCE INTELLIGENCE / RESEARCH</span><p>{t.scope}</p></div><div className="header-right"><span className="system-status">● {integrationLabel(summary?.amd_status,language)}</span><button className="language" onClick={()=>setLanguage(language==='es'?'en':'es')} aria-label="Change language">{language==='es'?'ES / EN':'EN / ES'}</button></div></header>
  {error?<section className="panel error" role="alert"><h2>{t.error}</h2><p>{error}</p><button onClick={()=>location.reload()}>{language==='es'?'Reintentar':'Retry'}</button></section>:!summary?<p className="empty">{t.loading}</p>:<>
  <div className="method-banner"><span>◷</span><Explain tip={t.lagTip}>{t.limits}</Explain><small>{summary.report_start} — {summary.report_end}</small></div>

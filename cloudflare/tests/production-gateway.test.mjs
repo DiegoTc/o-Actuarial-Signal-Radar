@@ -26,3 +26,16 @@ test('upstream errors, redirects and exceptions never expose credential or stack
  }
  const r=await proxyApi(request(),env,async()=>{throw Error('secret-stack')});assert.deepEqual(await r.json(),{error:'BACKEND_TEMPORARILY_UNAVAILABLE'});
 });
+
+test('forwards allowlisted forecast reads with the backend token and rejects writes', async () => {
+ const path = '/api/forecast/v3/institution?code=0601&series=Nacional';
+ const response = await proxyApi(request(path), env, async (url,init) => {
+  assert.ok(url.endsWith(path));
+  assert.equal(init.method,'GET');
+  assert.equal(init.headers.get('Authorization'),'Bearer '+env.DASHBOARD_BACKEND_TOKEN);
+  return Response.json({schema_version:1});
+ });
+ assert.equal(response.status,200);
+ assert.equal((await proxyApi(request('/api/forecast/v3/market',{method:'POST'}),env)).status,405);
+ assert.equal((await proxyApi(request('/api/forecast/v3/custom-file'),env)).status,404);
+});

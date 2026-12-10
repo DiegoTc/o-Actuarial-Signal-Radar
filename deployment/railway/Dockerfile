@@ -9,6 +9,7 @@ COPY scripts/ scripts/
 COPY schemas/ schemas/
 COPY data/ data/
 COPY reports/ reports/
+COPY research/ research/
 COPY docs/ docs/
 COPY evolus/ evolus/
 COPY deployment/railway/artifact-manifest.json deployment/railway/artifact-manifest.json

@@ -1,0 +1,23 @@
+{
+  "id": "forecast-v3-intervals-v1",
+  "base": "dfad61b",
+  "point_models": "Frozen V3 selections by series, code and scenario",
+  "phases_by_target": {
+    "development": ["2022-01-31", "2023-03-31"],
+    "calibration": ["2023-07-31", "2024-06-30"],
+    "confirmation": ["2024-10-31", "2024-12-31"],
+    "evaluation": ["2025-04-30", "2026-09-30"]
+  },
+  "baseline_min_n": 6,
+  "alternative_min_n_80": 8,
+  "empirical_alternatives_min_n_95": 40,
+  "nominal_levels": [80, 95],
+  "calibration": "same model/entity/currency/scenario/decision horizon; prior origin and realized targets only; alternatives additionally require simulated CNBS release at or before decision in both scenarios",
+  "conformal": "absolute error; rank ceil((n+1)*coverage); no finite interval if rank greater than n",
+  "bootstrap": {"candidate_blocks": [2, 3], "development_lag1_threshold": 0.2, "min_development_adjacent_pairs": 10, "min_blocks": 3, "replicates": 1000, "seed": 581021},
+  "adaptive": {"candidate_windows": [4, 6, 8], "default_window": 4, "min_scale_history": 4, "min_development_test_cases": 8, "min_scale": 0.01},
+  "acceptance_confirmation": {"min_targets": 3, "min_pairs": 12, "min_availability": 0.8, "max_coverage_shortfall": 0.10, "min_score_improvement": 0.05, "max_width_ratio": 1.25},
+  "dependent_diagnostics": {"target_month_blocks": [3, 6], "min_targets": 12, "replicates": 1000, "seed": 781113, "one_step_footprint": 1},
+  "market": "Separate guard for complete unchanged forecast-versus-target class-specific roster; baseline exact replication also reported on the original direct published-cohort footprint",
+  "unit_combined": "PROVISIONAL_HNL_EQUIVALENT"
+}

@@ -1,0 +1,100 @@
+{
+  "sources": [
+    {
+      "http_status": 200,
+      "final_url": "https://datos.cnbs.gob.hn/datastore/dump/b36f83a9-d763-41da-809b-7e379fac990f",
+      "content_type": "application/octet-stream",
+      "etag": null,
+      "last_modified": null,
+      "snapshot_id": "cnbs-20261118T024723051050Z-aff0f5a280c1",
+      "resource_id": "b36f83a9-d763-41da-809b-7e379fac990f",
+      "source_url": "https://datos.cnbs.gob.hn/datastore/dump/b36f83a9-d763-41da-809b-7e379fac990f",
+      "download_timestamp": "2026-11-18T02:47:23.051050+00:00",
+      "sha256": "aff0f5a280c116ce3562fe08037eaceceade3ef171fd15bd61087e24c07cc791",
+      "file_size": 1812244,
+      "metadata_url": "https://datos.cnbs.gob.hn/api/3/action/package_show?id=primas-y-siniestros",
+      "metadata_sha256": "cf3f1f5f7488001b3dc8339901011459aad17f32bb8181e059b9f6c756f71c36",
+      "metadata_http": {
+        "http_status": 200,
+        "final_url": "https://datos.cnbs.gob.hn/api/3/action/package_show?id=primas-y-siniestros",
+        "content_type": "application/json;charset=utf-8",
+        "etag": null,
+        "last_modified": null
+      },
+      "retrieval_method": "official-datastore-http",
+      "encoding": "utf-8-sig",
+      "rows": 17649,
+      "schema": {
+        "missing": [],
+        "unexpected": []
+      },
+      "first_report_date": "2018-01-31",
+      "last_report_date": "2026-09-30",
+      "october_2026_rows": 0
+    },
+    {
+      "resource_id": "b36f83a9-d763-41da-809b-7e379fac990f",
+      "source_url": "https://datos.cnbs.gob.hn/datastore/dump/b36f83a9-d763-41da-809b-7e379fac990f",
+      "download_timestamp": "2026-11-18T02:18:43.058715+00:00",
+      "sha256": "aff0f5a280c116ce3562fe08037eaceceade3ef171fd15bd61087e24c07cc791",
+      "file_size": 1812244,
+      "rows": 17649,
+      "encoding": "utf-8-sig",
+      "retrieval_method": "official-datastore-http",
+      "http_status": 200,
+      "final_url": "https://datos.cnbs.gob.hn/datastore/dump/b36f83a9-d763-41da-809b-7e379fac990f",
+      "content_type": "application/octet-stream",
+      "etag": null,
+      "last_modified": null,
+      "metadata_sha256": "cf3f1f5f7488001b3dc8339901011459aad17f32bb8181e059b9f6c756f71c36",
+      "schema": {
+        "missing": [],
+        "unexpected": []
+      },
+      "first_report_date": "2018-01-31",
+      "last_report_date": "2026-09-30",
+      "october_2026_rows": 0,
+      "snapshot_id": "cnbs-2026-09-observed"
+    },
+    {
+      "resource_id": "b36f83a9-d763-41da-809b-7e379fac990f",
+      "source_url": "https://datos.cnbs.gob.hn/datastore/dump/b36f83a9-d763-41da-809b-7e379fac990f",
+      "download_timestamp": "2026-10-03T16:41:14.238865+00:00",
+      "sha256": "7b92116c301279b38fc2fa1c6d531e5a2d8000466f0a9bf716e1a51144e4e5c5",
+      "file_size": 1791374,
+      "rows": 17445,
+      "encoding": "utf-8-sig",
+      "retrieval_method": "official-datastore-http",
+      "http_status": 200,
+      "final_url": "https://datos.cnbs.gob.hn/datastore/dump/b36f83a9-d763-41da-809b-7e379fac990f",
+      "content_type": "application/octet-stream",
+      "etag": null,
+      "last_modified": null,
+      "metadata_sha256": "cf3f1f5f7488001b3dc8339901011459aad17f32bb8181e059b9f6c756f71c36",
+      "schema": {
+        "missing": [],
+        "unexpected": []
+      },
+      "first_report_date": "2018-01-31",
+      "last_report_date": "2026-08-31",
+      "october_2026_rows": 0,
+      "snapshot_id": "retained-2026-10-03"
+    }
+  ],
+  "national_policy_sha256": "c719d7ad4b8d6a8dbe027fb3945d4e97fe027baf0fa0af2cd56e4101a07d3fdf",
+  "original_v1_v2_snapshot_registry_sha256": "d4c15a62da70dd6556aef46dce453e687572649a9b2c5905328d01e93626319e",
+  "implementation_sha256": {
+    "build.py": "ed98c08acb6c9561a045a5a30894b5c92cfc3715d094f350c62b1117bca00e21",
+    "series.py": "a95d406a6b92db937b765bdb63a999df9395a05f99eecfc16716c8e5b427d580",
+    "sources.py": "ed842d25147feca67d83a32ef9211e9c25ddb5341a5bd04f5f1200fa530f966e"
+  },
+  "output_sha256": {
+    "institution_coverage.csv": "5532badabce5676b92e6502757486dcd659345c9a9931543dc6d68a482b6fdcf",
+    "institution_monthly.csv": "8e2c471fba5a29d1914108e868559c1f9dcc2a688585cc772e16d98bf7013e00",
+    "market_monthly.csv": "9e589f61e56e590c1721908ca8c3fb77e70c23190d64a845230bceb4bea8abad",
+    "quality.json": "0bfa4627751e0afe88ffff5a804abf641809af0115877e2397a9e1e282851c78",
+    "september_reconciliation.csv": "ccf4f4ea274555670f63716f5ca2e71378699dd1e98dacf2987aec493c9b5935",
+    "september_reconciliation.json": "aa658a97c05057a9fbf5fadd8a55c77624fa88aed0db1e9cd987f056ec2a70c4",
+    "source_monthly_audit.csv": "786d5ca77ab8e7cd7f8483091d427e07099861fbec1e17d81436e19dfd39190b"
+  }
+}
