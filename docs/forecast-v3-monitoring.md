@@ -4,26 +4,9 @@ El seguimiento compara la publicación oficial de **Siniestros** con la corrida 
 
 ## Ejecutar
 
-Desde el worktree `o-Actuarial-Signal-Radar-v3-monitoring`, usando Python con la base horaria de Honduras disponible. Para la primera actualización se requiere el snapshot exacto de septiembre fijado en el manifiesto de V3. Esta ruta corresponde al worktree de Fase 1 en la máquina de desarrollo.
+El [runbook de main](RUNBOOK.md#actualizar-siniestros-de-la-cnbs) describe la restauración del registro, la inicialización con el snapshot exacto de septiembre y las consultas siguientes. Usa Python con la zona horaria de Honduras disponible.
 
-```bash
-PYTHONPATH=actuarial-engine python3 -m research.forecasting.v3.monitoring.update \
-  --baseline ../o-Actuarial-Signal-Radar-v3/.local/forecasting/v3/snapshots/cnbs-20261118T024723051050Z-aff0f5a280c1
-```
-
-Para la actualización mensual siguiente, el CLI usa el último snapshot verificado del registro local.
-
-```bash
-PYTHONPATH=actuarial-engine python3 -m research.forecasting.v3.monitoring.update
-```
-
-El resumen de salida indica la hora de consulta, último período oficial, SHA-256, diferencias crudas y mensuales, períodos añadidos o retirados y evaluación vigente. `--store` permite usar un directorio aislado para comprobaciones sin tocar el registro del dashboard. La vista local usa el registro por defecto.
-
-```bash
-DASHBOARD_LOCAL_PORT=3304 docker compose -p asr-forecast-v3-monitoring up -d --build
-```
-
-Abre [Forecast V3](http://127.0.0.1:3304/research/forecast-v3) y elige **Seguimiento de pronósticos**. Refresca la página después de una nueva consulta. El backend necesita los artefactos históricos ignorados de `data/processed` del dashboard base. Véase la [guía de Fase 3](forecast-v3-dashboard.md).
+`--store` permite usar un registro aislado. El dashboard local lee `.local/forecast-v3-monitoring/`. Abre [Forecast V3](http://127.0.0.1:3305/research/forecast-v3) y elige **Seguimiento de pronósticos**. Refresca la página después de cada consulta.
 
 ## Registro y criterios
 
@@ -36,17 +19,11 @@ Abre [Forecast V3](http://127.0.0.1:3304/research/forecast-v3) y elige **Seguimi
 
 ## Pruebas locales
 
-```bash
-DASHBOARD_LOCAL_PORT=3304 docker compose -p asr-forecast-v3-monitoring run --rm app pytest -q
-cd frontend
-npm run typecheck
-npm test
-DASHBOARD_TEST_URL=http://127.0.0.1:3304 RUN_LIVE_VALIDATION=0 npx playwright test --workers=2
-```
+Usa los [comandos de prueba del runbook](RUNBOOK.md#pruebas-y-otros-procedimientos).
 
 Las pruebas unitarias de actualización usan snapshots de prueba en directorios temporales. Playwright verifica el estado oficial local y usa una respuesta simulada únicamente para ejercitar la interfaz de errores y revisiones cuando todavía no hay resultados oficiales en el horizonte.
 
-## Verificación de entrega
+## Verificación histórica de entrega
 
 La consulta oficial del **18 de noviembre de 2026 a las 11:31:41**, hora de Honduras, recibió 17,649 filas y mantuvo como último cierre el **30 de septiembre de 2026**. El SHA-256 coincidió con el retenido de septiembre. Se incorporaron cero observaciones, se detectaron cero revisiones y se conservó la versión base. De los pronósticos con valor, quedaron pendientes 42 de mercado y 294 por aseguradora, repartidos entre los dos escenarios.
 

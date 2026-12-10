@@ -10,7 +10,7 @@ An insurance early-warning research system for **AMD Developer Hackathon: ACT II
 
 The research dashboard compares saved automobile claims forecasts against CNBS observations.
 Use the [local runbook](docs/RUNBOOK.md) to start Forecast V3, update the CNBS register and verify the four executive tables.
-See the [actuarial scope](docs/PROJECT_OVERVIEW.md) and [session handoff](SESSION_HANDOFF.md) for the current research worktree and verified status.
+See the [actuarial scope](docs/PROJECT_OVERVIEW.md) and [session handoff](SESSION_HANDOFF.md) for the integrated branch and verified status.
 
 ## The problem
 
