@@ -10,3 +10,4 @@ Las referencias de Git identifican hitos de implementación. Las fechas de ejecu
 | `dfad61b`, `216d029` | Monitor mensual CNBS de V3 y estudio separado de calibración de intervalos. |
 | `c551d6b`, `f5c9c51`, `fcbded9` | Auditoría agosto–octubre, resumen ejecutivo local y validación de cobertura y desempeño institucional. |
 | Diciembre de 2026 | El monitor incorporó el cierre de octubre. El resumen lee la evaluación verificada y expone las cuatro tablas de mercado y aseguradoras. Se incorporaron instrucciones permanentes, la guía operativa y el registro de estado de sesión. |
+| `0bbb706` | Integración de V1–V3 y validación institucional en `main`, con verificación del dashboard, los bundles congelados y el monitor contra CNBS. |
