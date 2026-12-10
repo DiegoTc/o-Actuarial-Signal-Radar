@@ -6,6 +6,12 @@ Start with the judge's guide for the problem, statistical/AI responsibilities, t
 
 Para una primera lectura, la guía para jueces explica el problema, las responsabilidades de estadística/IA, los casos y los límites reales. Los documentos técnicos contienen el detalle y la evidencia.
 
+## Proyecto y operación de Forecast V3
+
+- [Alcance actuarial](PROJECT_OVERVIEW.md) · [Arquitectura](ARCHITECTURE.md) · [Diccionario](DATA_DICTIONARY.md)
+- [Registro de modelos](MODEL_REGISTRY.md) · [Decisiones](DECISIONS.md) · [Cambios](CHANGELOG.md)
+- [Runbook local](RUNBOOK.md) · [Instrucciones para Codex](../AGENTS.md) · [Estado de sesión](../SESSION_HANDOFF.md)
+
 ## Reading paths
 
 | Audience / lector | Documents |
